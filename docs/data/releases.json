@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:27:19.732568+00:00",
+  "generatedAt": "2026-12-09T12:08:18.246162+00:00",
   "repository": "mjun0812/flash-attention-prebuild-wheels",
   "releaseCount": 100,
   "assetCount": 3872,
@@ -73,7 +73,7 @@
           "state": "uploaded",
           "size": 281806648,
           "digest": "sha256:7471c4a18f065424ac5f94345d495df5eab6fd647fde967303b9a3e91f8f89c9",
-          "download_count": 12,
+          "download_count": 17,
           "created_at": "2026-11-05T21:30:17Z",
           "updated_at": "2026-11-05T21:30:32Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.7.0/flash_attn-2.8.4%2Brocm7.14torch2.15git4a948e9-cp311-cp311-linux_x86_64.whl"
@@ -109,7 +109,7 @@
           "state": "uploaded",
           "size": 281809795,
           "digest": "sha256:f0a86edd2beb7d835eadc68c25da761b3b3999f3587b65440599483fa203ebdb",
-          "download_count": 83,
+          "download_count": 84,
           "created_at": "2026-11-06T21:02:13Z",
           "updated_at": "2026-11-06T21:02:28Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.7.0/flash_attn-2.8.4%2Brocm7.14torch2.15git4a948e9-cp312-cp312-linux_x86_64.whl"
@@ -145,7 +145,7 @@
           "state": "uploaded",
           "size": 281808919,
           "digest": "sha256:74125082aceb3bfed7d100de39adf8acd641c9bc5299bb8ebf73a0a3982c8aea",
-          "download_count": 18,
+          "download_count": 19,
           "created_at": "2026-11-05T01:07:53Z",
           "updated_at": "2026-11-05T01:08:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.7.0/flash_attn-2.8.4%2Brocm7.14torch2.15git4a948e9-cp313-cp313-linux_x86_64.whl"
@@ -217,7 +217,7 @@
           "state": "uploaded",
           "size": 281808375,
           "digest": "sha256:8b969c867b0a43debf4c8c4e092ba0c86c24e16b96483d3522125d70dacc8421",
-          "download_count": 7,
+          "download_count": 8,
           "created_at": "2026-11-06T11:31:02Z",
           "updated_at": "2026-11-06T11:31:16Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.7.0/flash_attn-2.8.4%2Brocm7.14torch2.15git4a948e9-cp315-cp315-linux_x86_64.whl"
@@ -332,7 +332,7 @@
           "state": "uploaded",
           "size": 240171025,
           "digest": "sha256:a3b5a95647d764e5b466281f60162fe9bb91598410d598352de68223efbd6e39",
-          "download_count": 163,
+          "download_count": 174,
           "created_at": "2026-11-05T04:04:24Z",
           "updated_at": "2026-11-05T04:04:32Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.1/flash_attn-2.8.3%2Bcu134torch2.15-cp312-cp312-win_amd64.whl"
@@ -368,7 +368,7 @@
           "state": "uploaded",
           "size": 240170928,
           "digest": "sha256:512a031f09f3c05f63df66ec786555a128259ab7b2cc7829009e5a0714dfe38b",
-          "download_count": 84,
+          "download_count": 85,
           "created_at": "2026-11-05T04:28:40Z",
           "updated_at": "2026-11-05T04:28:46Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.1/flash_attn-2.8.3%2Bcu134torch2.15-cp313-cp313-win_amd64.whl"
@@ -404,7 +404,7 @@
           "state": "uploaded",
           "size": 239888945,
           "digest": "sha256:d6623134f46848a09636a8d04c3625366a3a26238559955b143a7e92b2aa6f67",
-          "download_count": 66,
+          "download_count": 67,
           "created_at": "2026-11-06T04:54:41Z",
           "updated_at": "2026-11-06T04:54:52Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.1/flash_attn-2.8.3%2Bcu134torch2.15-cp314-cp314-win_amd64.whl"
@@ -440,7 +440,7 @@
           "state": "uploaded",
           "size": 239888546,
           "digest": "sha256:7dee4164087caf4ac4304b5cd8f9a1180620818bbc8bb24cdd6abd7e6bb1256b",
-          "download_count": 22,
+          "download_count": 29,
           "created_at": "2026-11-07T11:41:35Z",
           "updated_at": "2026-11-07T11:41:44Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.1/flash_attn-2.8.3%2Bcu134torch2.15-cp315-cp315-win_amd64.whl"
@@ -555,7 +555,7 @@
           "state": "uploaded",
           "size": 241193126,
           "digest": "sha256:7cccf8ced56bf000579dcbe0fc18c88c71a1b1bd415eb72d64800610c2cf7c63",
-          "download_count": 21,
+          "download_count": 22,
           "created_at": "2026-11-04T05:11:40Z",
           "updated_at": "2026-11-04T05:11:46Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3%2Bcu132torch2.15-cp311-cp311-win_amd64.whl"
@@ -591,7 +591,7 @@
           "state": "uploaded",
           "size": 244528360,
           "digest": "sha256:a9a6cbd1bd3e40fe63e956e5c14bebb79c49b6d0a33979cb4a2937c55a2d9770",
-          "download_count": 4612,
+          "download_count": 4940,
           "created_at": "2026-11-04T02:37:49Z",
           "updated_at": "2026-11-04T02:37:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3%2Bcu132torch2.15-cp312-cp312-linux_aarch64.whl"
@@ -627,7 +627,7 @@
           "state": "uploaded",
           "size": 241190574,
           "digest": "sha256:7ec792a7ce30fb96382e44d1ec20ed75970f2fbe0bb830b08a9c4769e3326075",
-          "download_count": 103,
+          "download_count": 108,
           "created_at": "2026-11-04T04:28:16Z",
           "updated_at": "2026-11-04T04:28:22Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3%2Bcu132torch2.15-cp312-cp312-win_amd64.whl"
@@ -699,7 +699,7 @@
           "state": "uploaded",
           "size": 241207627,
           "digest": "sha256:3d5f60c72b518f2bcb46015b72823df88324b8a604f26ce8ecd8c21a20e535dd",
-          "download_count": 81,
+          "download_count": 83,
           "created_at": "2026-11-04T04:35:39Z",
           "updated_at": "2026-11-04T04:35:50Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3%2Bcu132torch2.15-cp313-cp313-win_amd64.whl"
@@ -771,7 +771,7 @@
           "state": "uploaded",
           "size": 240922232,
           "digest": "sha256:58d1b0669093164c912922228c46ce407ccdeda8f4a9f4cd56dfd48e10c8a589",
-          "download_count": 18,
+          "download_count": 20,
           "created_at": "2026-11-04T05:28:27Z",
           "updated_at": "2026-11-04T05:28:33Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3%2Bcu132torch2.15-cp314-cp314-win_amd64.whl"
@@ -879,7 +879,7 @@
           "state": "uploaded",
           "size": 240911321,
           "digest": "sha256:5938bdcb10f07f61c1d178a4d351909ab544fb6e6a582b84a888c62e06b35eb5",
-          "download_count": 16,
+          "download_count": 17,
           "created_at": "2026-11-04T05:48:13Z",
           "updated_at": "2026-11-04T05:48:29Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3%2Bcu132torch2.15-cp315-cp315-win_amd64.whl"
@@ -987,7 +987,7 @@
           "state": "uploaded",
           "size": 243541420,
           "digest": "sha256:1c4bc4b54a594f08ab20c9aac9dc7395142aa05882b5c915484ff95836744613",
-          "download_count": 992,
+          "download_count": 994,
           "created_at": "2026-11-04T02:57:34Z",
           "updated_at": "2026-11-04T02:57:43Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3%2Bcu134torch2.15-cp312-cp312-linux_aarch64.whl"
@@ -1239,7 +1239,7 @@
           "state": "uploaded",
           "size": 384373908,
           "digest": "sha256:627252af413eb4b9ee4e0cf10d26d87e05ba6bbaa8996298fc5ed871ce60857b",
-          "download_count": 15,
+          "download_count": 16,
           "created_at": "2026-11-04T14:04:02Z",
           "updated_at": "2026-11-04T14:04:21Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn_3-3.0.0%2Bcu132torch2.15gite2743ab-cp39-abi3-win_amd64.whl"
@@ -1834,7 +1834,7 @@
           "state": "uploaded",
           "size": 179791233,
           "digest": "sha256:16c2c012a6d7f6ff66bdc504051ee4b861a05dcd1990ad31d3294ee9387760d9",
-          "download_count": 4,
+          "download_count": 5,
           "created_at": "2026-11-01T12:59:31Z",
           "updated_at": "2026-11-01T12:59:40Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3%2Bcu132torch2.15-cp315-cp315t-linux_x86_64.whl"
@@ -1906,7 +1906,7 @@
           "state": "uploaded",
           "size": 179727765,
           "digest": "sha256:fa10d809db1dbc4da17aca807858e40f36e67fa3a5a7ab40cfd606b2dd7d81a2",
-          "download_count": 6,
+          "download_count": 7,
           "created_at": "2026-11-01T14:51:04Z",
           "updated_at": "2026-11-01T14:51:11Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3%2Bcu134torch2.15-cp311-cp311-linux_x86_64.whl"
@@ -1942,7 +1942,7 @@
           "state": "uploaded",
           "size": 179729093,
           "digest": "sha256:acba2f091ad79c172226cda0b9727725c1b8db616904059de78faed821e81e2c",
-          "download_count": 3,
+          "download_count": 4,
           "created_at": "2026-11-01T14:52:01Z",
           "updated_at": "2026-11-01T14:52:10Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3%2Bcu134torch2.15-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -1978,7 +1978,7 @@
           "state": "uploaded",
           "size": 179731888,
           "digest": "sha256:02fbc44ec4a3d2d9a952e24f9fb46e828b802c716cc167e1bd92550bdf58a6ff",
-          "download_count": 10,
+          "download_count": 11,
           "created_at": "2026-11-01T23:44:21Z",
           "updated_at": "2026-11-01T23:44:31Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3%2Bcu134torch2.15-cp312-cp312-linux_x86_64.whl"
@@ -2338,7 +2338,7 @@
           "state": "uploaded",
           "size": 179752792,
           "digest": "sha256:356aa837bb38daf4c062303421797668b15f09dcf23725cea388416e3b3b3d6a",
-          "download_count": 3,
+          "download_count": 4,
           "created_at": "2026-11-01T13:50:00Z",
           "updated_at": "2026-11-01T13:50:08Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3%2Bcu134torch2.15-cp315-cp315t-linux_x86_64.whl"
@@ -2446,7 +2446,7 @@
           "state": "uploaded",
           "size": 374154813,
           "digest": "sha256:cc3cb571b5329c0871f2eb3d763868dd766dc3065e95355ca13a2c430d5254b5",
-          "download_count": 3,
+          "download_count": 4,
           "created_at": "2026-11-01T05:29:03Z",
           "updated_at": "2026-11-01T05:29:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4%2Bcu132torch2.15-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -2986,7 +2986,7 @@
           "state": "uploaded",
           "size": 372904655,
           "digest": "sha256:71f648dda54d9d53c5f3baeef386a35f3acce74bb724462ba92ccf0a924a9b78",
-          "download_count": 3,
+          "download_count": 4,
           "created_at": "2026-11-01T18:56:27Z",
           "updated_at": "2026-11-01T18:56:44Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4%2Bcu134torch2.15-cp312-cp312-linux_x86_64.whl"
@@ -3022,7 +3022,7 @@
           "state": "uploaded",
           "size": 372906131,
           "digest": "sha256:48aafd14b2d0cdf8c78e980a8bfcc2eb29ce2cf5a626cb9aea56554a1f36d0b7",
-          "download_count": 3,
+          "download_count": 4,
           "created_at": "2026-11-01T18:58:17Z",
           "updated_at": "2026-11-01T18:58:34Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4%2Bcu134torch2.15-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -3130,7 +3130,7 @@
           "state": "uploaded",
           "size": 372903386,
           "digest": "sha256:13b5f0f5fd311cc00746e0a0e5ab44ca9eaa69e99eeb85e9b79d8c759a8b9e11",
-          "download_count": 3,
+          "download_count": 4,
           "created_at": "2026-11-03T00:32:11Z",
           "updated_at": "2026-11-03T00:32:30Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4%2Bcu134torch2.15-cp314-cp314-linux_x86_64.whl"
@@ -3418,7 +3418,7 @@
           "state": "uploaded",
           "size": 244561795,
           "digest": "sha256:6533f60019a248e70d5b88e6abf2f3dd66d22ebcebc8ee1e30f3ab40acaad0c6",
-          "download_count": 114,
+          "download_count": 116,
           "created_at": "2026-11-01T10:03:29Z",
           "updated_at": "2026-11-01T10:03:42Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu132torch2.15-cp311-cp311-linux_x86_64.whl"
@@ -3490,7 +3490,7 @@
           "state": "uploaded",
           "size": 244563786,
           "digest": "sha256:aa7163e1b76c71f1a0e550b99594ade436242b68830e748bce899d7484780235",
-          "download_count": 7577,
+          "download_count": 7912,
           "created_at": "2026-11-01T09:24:57Z",
           "updated_at": "2026-11-01T09:25:07Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu132torch2.15-cp312-cp312-linux_x86_64.whl"
@@ -3526,7 +3526,7 @@
           "state": "uploaded",
           "size": 244565257,
           "digest": "sha256:1342bb5f628d6577b03fc3cddd1d6c5235e32702a250cb7abbd95334e97b2f05",
-          "download_count": 115,
+          "download_count": 128,
           "created_at": "2026-11-01T09:26:14Z",
           "updated_at": "2026-11-01T09:26:25Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu132torch2.15-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -3562,7 +3562,7 @@
           "state": "uploaded",
           "size": 244563372,
           "digest": "sha256:06c2d5fefd4095ce2fa7229d847e96254072f3d367a8522f8dde23c152aeafd3",
-          "download_count": 5838,
+          "download_count": 5856,
           "created_at": "2026-11-01T12:11:54Z",
           "updated_at": "2026-11-01T12:12:03Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu132torch2.15-cp313-cp313-linux_x86_64.whl"
@@ -3598,7 +3598,7 @@
           "state": "uploaded",
           "size": 244564842,
           "digest": "sha256:f1cd09f442a37b718fa4b30576bb182f452b580c91539a52bb5d07e4c33ef8ba",
-          "download_count": 16,
+          "download_count": 18,
           "created_at": "2026-11-01T12:13:10Z",
           "updated_at": "2026-11-01T12:13:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu132torch2.15-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -3634,7 +3634,7 @@
           "state": "uploaded",
           "size": 244561710,
           "digest": "sha256:633d267e8dce51a62c8406797ef9cb28b90f50d39f70dbdc3e8aec97ac7bf71f",
-          "download_count": 1197,
+          "download_count": 1198,
           "created_at": "2026-11-02T12:22:49Z",
           "updated_at": "2026-11-02T12:23:04Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu132torch2.15-cp314-cp314-linux_x86_64.whl"
@@ -3994,7 +3994,7 @@
           "state": "uploaded",
           "size": 243596376,
           "digest": "sha256:129356be2136d23d91f06056acca6e289977c484edc4847e0f5a1749ac3d291a",
-          "download_count": 1105,
+          "download_count": 1113,
           "created_at": "2026-11-01T20:17:50Z",
           "updated_at": "2026-11-01T20:18:00Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu134torch2.15-cp312-cp312-linux_x86_64.whl"
@@ -4066,7 +4066,7 @@
           "state": "uploaded",
           "size": 243596205,
           "digest": "sha256:1b1bcb28a3ef3c32f8dbf399861d548ee33a7f45b114b483986dc0c29f1d35e4",
-          "download_count": 1060,
+          "download_count": 1063,
           "created_at": "2026-11-02T13:57:19Z",
           "updated_at": "2026-11-02T13:57:33Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu134torch2.15-cp313-cp313-linux_x86_64.whl"
@@ -4102,7 +4102,7 @@
           "state": "uploaded",
           "size": 243597679,
           "digest": "sha256:47de4a4f6bf1e06f8318bf354312e9df7f966a4209d2471964208bebe02c86a2",
-          "download_count": 13,
+          "download_count": 14,
           "created_at": "2026-11-02T13:58:41Z",
           "updated_at": "2026-11-02T13:58:53Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu134torch2.15-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -4138,7 +4138,7 @@
           "state": "uploaded",
           "size": 243595622,
           "digest": "sha256:b884ec6675b18dccf89e405ea5dc8274d950ecda6c2467da1b9281e48de71f2d",
-          "download_count": 342,
+          "download_count": 355,
           "created_at": "2026-11-02T19:28:34Z",
           "updated_at": "2026-11-02T19:28:47Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu134torch2.15-cp314-cp314-linux_x86_64.whl"
@@ -4318,7 +4318,7 @@
           "state": "uploaded",
           "size": 243597787,
           "digest": "sha256:a2f60700af45aa2ba6aa0abed557bdbbd54a9912aee6f84fcb49dbeae2c936c7",
-          "download_count": 5,
+          "download_count": 6,
           "created_at": "2026-11-01T10:45:45Z",
           "updated_at": "2026-11-01T10:45:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3%2Bcu134torch2.15-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -4426,7 +4426,7 @@
           "state": "uploaded",
           "size": 402752151,
           "digest": "sha256:8ef520b895861467e75c98f0afa85ea2b297a950fc3078d647dd142776ca0bd2",
-          "download_count": 3901,
+          "download_count": 4273,
           "created_at": "2026-11-01T04:30:03Z",
           "updated_at": "2026-11-01T04:30:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn_3-3.0.0%2Bcu132torch2.15gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -4462,7 +4462,7 @@
           "state": "uploaded",
           "size": 402752461,
           "digest": "sha256:c2dcdb73dfc3be4f40824e6c24f502263addf59038bf8abf826c58daf68dd0d3",
-          "download_count": 16,
+          "download_count": 28,
           "created_at": "2026-11-01T04:31:50Z",
           "updated_at": "2026-11-01T04:32:06Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn_3-3.0.0%2Bcu132torch2.15gite2743ab-cp39-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -4848,7 +4848,7 @@
           "state": "uploaded",
           "size": 330687487,
           "digest": "sha256:e72232de552bd70b4346a2261f262cd3adae87b34c5c9cfc12fbce077ab16ea0",
-          "download_count": 15,
+          "download_count": 16,
           "created_at": "2026-10-04T01:15:13Z",
           "updated_at": "2026-10-04T01:15:27Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.3.0/flash_attn-2.8.4%2Brocm7.1torch2.11git4a948e9-cp310-cp310-linux_x86_64.whl"
@@ -5143,7 +5143,7 @@
           "state": "uploaded",
           "size": 330694451,
           "digest": "sha256:ce167af3c56e8fddf092393b5222076cd275521540ed9f084c5f1eb1239b2cf5",
-          "download_count": 21,
+          "download_count": 22,
           "created_at": "2026-10-01T23:34:04Z",
           "updated_at": "2026-10-01T23:34:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.2.0/flash_attn-2.8.4%2Brocm7.1torch2.12git4a948e9-cp312-cp312-linux_x86_64.whl"
@@ -5601,7 +5601,7 @@
           "state": "uploaded",
           "size": 315740612,
           "digest": "sha256:e8d18d67e1d66418e5171d2e31bdfafc07d5f404c8b3c305fac01e555f3cf83b",
-          "download_count": 84,
+          "download_count": 85,
           "created_at": "2026-09-18T12:54:57Z",
           "updated_at": "2026-09-18T12:57:02Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.0.0/flash_attn-2.8.4%2Brocm7.2torch2.14git4a948e9-cp312-cp312-linux_x86_64.whl"
@@ -5673,7 +5673,7 @@
           "state": "uploaded",
           "size": 315737250,
           "digest": "sha256:a0bebadbbbf0d7ed0e7a74b59f2ecf8f6920fbdee19bf9d546728dea402a9e31",
-          "download_count": 27,
+          "download_count": 28,
           "created_at": "2026-09-20T00:02:33Z",
           "updated_at": "2026-09-20T00:02:52Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.0.0/flash_attn-2.8.4%2Brocm7.2torch2.14git4a948e9-cp314-cp314-linux_x86_64.whl"
@@ -5764,7 +5764,7 @@
           "state": "uploaded",
           "size": 114594808,
           "digest": "sha256:983ebb647c493297354cfd5f8476e8f10420923982c5ad3c99d27c09d5e29d13",
-          "download_count": 75,
+          "download_count": 76,
           "created_at": "2026-09-08T22:38:39Z",
           "updated_at": "2026-09-08T22:38:43Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn-2.8.3%2Bcu126torch2.14-cp310-cp310-win_amd64.whl"
@@ -5800,7 +5800,7 @@
           "state": "uploaded",
           "size": 114595787,
           "digest": "sha256:395c96cac4162b7fb5fbbb525b91115e435409360833a096d928cc278ca8c897",
-          "download_count": 61,
+          "download_count": 62,
           "created_at": "2026-09-10T00:00:16Z",
           "updated_at": "2026-09-10T00:00:19Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn-2.8.3%2Bcu126torch2.14-cp311-cp311-win_amd64.whl"
@@ -5944,7 +5944,7 @@
           "state": "uploaded",
           "size": 239371690,
           "digest": "sha256:28ac58ae5993b271f605455c0dca42ffe8b726dbd6e92953f2932c9ec3958e43",
-          "download_count": 226,
+          "download_count": 229,
           "created_at": "2026-09-10T02:13:00Z",
           "updated_at": "2026-09-10T02:13:08Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn-2.8.3%2Bcu130torch2.14-cp310-cp310-win_amd64.whl"
@@ -5980,7 +5980,7 @@
           "state": "uploaded",
           "size": 239372048,
           "digest": "sha256:fe199d88c7e2c6dd94ae8d779ae82e4aea4d05dcae46ed209c0e6998a01fe1b7",
-          "download_count": 205,
+          "download_count": 210,
           "created_at": "2026-09-10T02:37:14Z",
           "updated_at": "2026-09-10T02:37:19Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn-2.8.3%2Bcu130torch2.14-cp311-cp311-win_amd64.whl"
@@ -6016,7 +6016,7 @@
           "state": "uploaded",
           "size": 239372475,
           "digest": "sha256:090e78a61613e6c27a948b14808ba358fe77e250ff701b3c7fe1be42569e7134",
-          "download_count": 8738,
+          "download_count": 8777,
           "created_at": "2026-09-10T01:36:57Z",
           "updated_at": "2026-09-10T01:37:06Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn-2.8.3%2Bcu130torch2.14-cp312-cp312-win_amd64.whl"
@@ -6052,7 +6052,7 @@
           "state": "uploaded",
           "size": 239371976,
           "digest": "sha256:49498da241ac5d80c6218d2b8f3be06665859864b264435b47a71bd1164799ea",
-          "download_count": 32318,
+          "download_count": 32978,
           "created_at": "2026-09-10T03:15:59Z",
           "updated_at": "2026-09-10T03:16:07Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn-2.8.3%2Bcu130torch2.14-cp313-cp313-win_amd64.whl"
@@ -6088,7 +6088,7 @@
           "state": "uploaded",
           "size": 239076336,
           "digest": "sha256:f08ae8aa81528379ccbb596c781a398f80f24cf17a11ee763221f0060b64b640",
-          "download_count": 6650,
+          "download_count": 6666,
           "created_at": "2026-09-10T02:34:08Z",
           "updated_at": "2026-09-10T02:34:16Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn-2.8.3%2Bcu130torch2.14-cp314-cp314-win_amd64.whl"
@@ -6196,7 +6196,7 @@
           "state": "uploaded",
           "size": 241191172,
           "digest": "sha256:04637a0ebeb9e5cc3f443f2ad8a23d347761f73256a05be6ddc4f6765a7e2b6f",
-          "download_count": 314,
+          "download_count": 338,
           "created_at": "2026-09-11T20:50:51Z",
           "updated_at": "2026-09-11T20:50:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn-2.8.3%2Bcu132torch2.14-cp312-cp312-win_amd64.whl"
@@ -6232,7 +6232,7 @@
           "state": "uploaded",
           "size": 241191917,
           "digest": "sha256:c93ddab694e5883bf003c96eea8949180c4d8ae3a758076b35691ff5b8f066fe",
-          "download_count": 7259,
+          "download_count": 7476,
           "created_at": "2026-09-11T19:55:35Z",
           "updated_at": "2026-09-11T19:55:43Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn-2.8.3%2Bcu132torch2.14-cp313-cp313-win_amd64.whl"
@@ -6304,7 +6304,7 @@
           "state": "uploaded",
           "size": 424898611,
           "digest": "sha256:e48db4b0d2d74ca5d962916ce8ae161eb0896327640628a8a9f4c7396e068cfd",
-          "download_count": 27,
+          "download_count": 28,
           "created_at": "2026-09-12T05:04:51Z",
           "updated_at": "2026-09-12T05:05:02Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn_3-3.0.0%2Bcu126torch2.14gite2743ab-cp39-abi3-win_amd64.whl"
@@ -6755,7 +6755,7 @@
           "state": "uploaded",
           "size": 242614136,
           "digest": "sha256:8270ec4b84b48377bc4663fdf9a1101e663dc49c7c4aafc82f0e54009f72cbc8",
-          "download_count": 21067,
+          "download_count": 21730,
           "created_at": "2026-09-09T23:42:42Z",
           "updated_at": "2026-09-09T23:42:51Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.1/flash_attn-2.8.3%2Bcu130torch2.14-cp312-cp312-linux_aarch64.whl"
@@ -6899,7 +6899,7 @@
           "state": "uploaded",
           "size": 244494880,
           "digest": "sha256:dabf4b9189d6da492d352ae5e200db943587a61dccd3a6db6896e5b680e35096",
-          "download_count": 10,
+          "download_count": 11,
           "created_at": "2026-09-10T00:36:22Z",
           "updated_at": "2026-09-10T00:36:33Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.1/flash_attn-2.8.3%2Bcu132torch2.14-cp310-cp310-linux_aarch64.whl"
@@ -6971,7 +6971,7 @@
           "state": "uploaded",
           "size": 244510384,
           "digest": "sha256:8670db1f28099b9654e61a60ea0ff11c7881e0c1b2868aa43dfa085df73e6001",
-          "download_count": 567,
+          "download_count": 568,
           "created_at": "2026-09-08T22:35:43Z",
           "updated_at": "2026-09-08T22:35:49Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.1/flash_attn-2.8.3%2Bcu132torch2.14-cp312-cp312-linux_aarch64.whl"
@@ -7007,7 +7007,7 @@
           "state": "uploaded",
           "size": 244510304,
           "digest": "sha256:d015d60d6d8af4b9b38c9f181379f519d276088f25b5b0d4d25203918ec45bf4",
-          "download_count": 6263,
+          "download_count": 6469,
           "created_at": "2026-09-09T23:55:46Z",
           "updated_at": "2026-09-09T23:55:51Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.1/flash_attn-2.8.3%2Bcu132torch2.14-cp313-cp313-linux_aarch64.whl"
@@ -7302,7 +7302,7 @@
           "state": "uploaded",
           "size": 185566829,
           "digest": "sha256:ee7a8e1056cef828acf4d0204496b16089171a6de8dd059ac0169f8ce47c62cf",
-          "download_count": 8,
+          "download_count": 9,
           "created_at": "2026-09-08T20:20:20Z",
           "updated_at": "2026-09-08T20:20:31Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.6.3%2Bcu126torch2.14-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -7734,7 +7734,7 @@
           "state": "uploaded",
           "size": 179223942,
           "digest": "sha256:3c846168bdfbb2fa884c655fcc54cf2df75b3a959e4ef987f1412d57f9251e1c",
-          "download_count": 13,
+          "download_count": 14,
           "created_at": "2026-09-08T11:55:30Z",
           "updated_at": "2026-09-08T11:55:42Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.6.3%2Bcu130torch2.14-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -7914,7 +7914,7 @@
           "state": "uploaded",
           "size": 179247474,
           "digest": "sha256:16ff40af6329b79d0dc7f7ed470520c7291a3f1bc0cd5de52bc07b4379d4dc6d",
-          "download_count": 66,
+          "download_count": 71,
           "created_at": "2026-09-08T09:44:01Z",
           "updated_at": "2026-09-08T09:44:12Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.6.3%2Bcu130torch2.14-cp313-cp313-linux_x86_64.whl"
@@ -8166,7 +8166,7 @@
           "state": "uploaded",
           "size": 179724647,
           "digest": "sha256:a344fc7fc3b5de614be047093a4284f9c88e6ea017e1710ac427a164d6f68946",
-          "download_count": 6,
+          "download_count": 7,
           "created_at": "2026-09-09T00:00:35Z",
           "updated_at": "2026-09-09T00:00:46Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.6.3%2Bcu132torch2.14-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -9930,7 +9930,7 @@
           "state": "uploaded",
           "size": 117181735,
           "digest": "sha256:f0246b434d2d71f8d5f16823fe859c813dc0febf1f576cd30e599fbed4434661",
-          "download_count": 15,
+          "download_count": 16,
           "created_at": "2026-09-08T09:31:25Z",
           "updated_at": "2026-09-08T09:31:30Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu126torch2.14-cp311-cp311-linux_x86_64.whl"
@@ -10002,7 +10002,7 @@
           "state": "uploaded",
           "size": 117181569,
           "digest": "sha256:87e2f7356a1e5dd955a1c7b1280c28643a22bfec3b7128d633e701a029ea30b6",
-          "download_count": 454,
+          "download_count": 465,
           "created_at": "2026-09-08T19:08:54Z",
           "updated_at": "2026-09-08T19:08:59Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu126torch2.14-cp312-cp312-linux_x86_64.whl"
@@ -10038,7 +10038,7 @@
           "state": "uploaded",
           "size": 117183041,
           "digest": "sha256:acbe007d3472fb972a4cc29bb03eaebfb41fbfd5b67a3b065b886c9c2177650b",
-          "download_count": 789,
+          "download_count": 829,
           "created_at": "2026-09-08T19:09:36Z",
           "updated_at": "2026-09-08T19:09:42Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu126torch2.14-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -10290,7 +10290,7 @@
           "state": "uploaded",
           "size": 242653124,
           "digest": "sha256:6984c11cf74fe76b966e58f71f8c7e3d2e016750a48380d0d933afff65661876",
-          "download_count": 326,
+          "download_count": 329,
           "created_at": "2026-09-08T08:43:00Z",
           "updated_at": "2026-09-08T08:43:15Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu130torch2.14-cp310-cp310-linux_x86_64.whl"
@@ -10362,7 +10362,7 @@
           "state": "uploaded",
           "size": 242669290,
           "digest": "sha256:6e9f24d362a4c3cd80f30c76b40ef81e35f6c7353cc4103c708d9f4e004088bc",
-          "download_count": 4300,
+          "download_count": 4535,
           "created_at": "2026-09-08T05:42:04Z",
           "updated_at": "2026-09-08T05:42:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu130torch2.14-cp311-cp311-linux_x86_64.whl"
@@ -10434,7 +10434,7 @@
           "state": "uploaded",
           "size": 242670486,
           "digest": "sha256:623308fbb31944b6c312b0cc0c500d73d41e5c41e9d8933c27d290e0ca45caac",
-          "download_count": 33233,
+          "download_count": 34769,
           "created_at": "2026-09-08T08:51:17Z",
           "updated_at": "2026-09-08T08:51:27Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu130torch2.14-cp312-cp312-linux_x86_64.whl"
@@ -10470,7 +10470,7 @@
           "state": "uploaded",
           "size": 242671957,
           "digest": "sha256:0861f5f4ee9041c3bf1048412f6ca7ec8c56f29a2aad3606871af2655eb64621",
-          "download_count": 1637,
+          "download_count": 1685,
           "created_at": "2026-09-08T08:52:35Z",
           "updated_at": "2026-09-08T08:52:46Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu130torch2.14-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -10506,7 +10506,7 @@
           "state": "uploaded",
           "size": 242671021,
           "digest": "sha256:9f4535ae1595445251944bf9836495ae6e92072d47afab36844dbbd8eead673a",
-          "download_count": 6072,
+          "download_count": 6219,
           "created_at": "2026-09-10T01:07:55Z",
           "updated_at": "2026-09-10T01:08:10Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu130torch2.14-cp313-cp313-linux_x86_64.whl"
@@ -10542,7 +10542,7 @@
           "state": "uploaded",
           "size": 242672493,
           "digest": "sha256:f0650aaf9b0767468382152431bb965708c31ca67d439ebcc5d516ae312a8ee4",
-          "download_count": 153,
+          "download_count": 154,
           "created_at": "2026-09-10T01:08:54Z",
           "updated_at": "2026-09-10T01:09:10Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu130torch2.14-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -10578,7 +10578,7 @@
           "state": "uploaded",
           "size": 242670539,
           "digest": "sha256:352986c3388ed725c6e772cad444fd8d79b65b41e5ae79fbdc5cad0ff2cb9ada",
-          "download_count": 879,
+          "download_count": 881,
           "created_at": "2026-09-10T14:38:48Z",
           "updated_at": "2026-09-10T14:38:59Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu130torch2.14-cp314-cp314-linux_x86_64.whl"
@@ -10614,7 +10614,7 @@
           "state": "uploaded",
           "size": 242672012,
           "digest": "sha256:e08fb5230c95fff950c686e5c3a97729cec997beb8e83d7c625692879731e4e8",
-          "download_count": 201,
+          "download_count": 202,
           "created_at": "2026-09-10T14:40:07Z",
           "updated_at": "2026-09-10T14:40:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu130torch2.14-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -10866,7 +10866,7 @@
           "state": "uploaded",
           "size": 244543753,
           "digest": "sha256:552a504fa49569e8f21d2bc90e91bdd53419dd4c9b6bd34399fae86f6d0e99dd",
-          "download_count": 1656,
+          "download_count": 1689,
           "created_at": "2026-09-08T04:01:04Z",
           "updated_at": "2026-09-08T04:01:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu132torch2.14-cp312-cp312-linux_x86_64.whl"
@@ -10902,7 +10902,7 @@
           "state": "uploaded",
           "size": 244545224,
           "digest": "sha256:40fdf809cf64c783744a861b1dbfebeaa3e758966c39176aac8982b81546976a",
-          "download_count": 154,
+          "download_count": 155,
           "created_at": "2026-09-08T04:02:24Z",
           "updated_at": "2026-09-08T04:02:33Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu132torch2.14-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -10938,7 +10938,7 @@
           "state": "uploaded",
           "size": 244545248,
           "digest": "sha256:ea17e60799f976ae398261073981fe957fe79c525a5ed1ac0af0b57affe2e2a9",
-          "download_count": 7287,
+          "download_count": 7501,
           "created_at": "2026-09-08T16:04:12Z",
           "updated_at": "2026-09-08T16:04:25Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu132torch2.14-cp313-cp313-linux_x86_64.whl"
@@ -10974,7 +10974,7 @@
           "state": "uploaded",
           "size": 244546721,
           "digest": "sha256:9f32a120a019101fff9ec17519eede975941dbe1f449ba8640e28c690e68167c",
-          "download_count": 75,
+          "download_count": 76,
           "created_at": "2026-09-08T16:05:33Z",
           "updated_at": "2026-09-08T16:05:45Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu132torch2.14-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -11010,7 +11010,7 @@
           "state": "uploaded",
           "size": 244543460,
           "digest": "sha256:39e4c89d3d4899798acc8e6dbf260dd83a6a48a1f1c5397b2824c1b2fa607ed9",
-          "download_count": 334,
+          "download_count": 336,
           "created_at": "2026-09-10T05:15:05Z",
           "updated_at": "2026-09-10T05:15:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu132torch2.14-cp314-cp314-linux_x86_64.whl"
@@ -11046,7 +11046,7 @@
           "state": "uploaded",
           "size": 244544934,
           "digest": "sha256:1d367e0bd86b87a206ec2a739de941f112eba0e4a4ec4eb6ceda41b8f7fe2641",
-          "download_count": 996,
+          "download_count": 1005,
           "created_at": "2026-09-10T05:16:03Z",
           "updated_at": "2026-09-10T05:16:18Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3%2Bcu132torch2.14-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -11226,7 +11226,7 @@
           "state": "uploaded",
           "size": 402616064,
           "digest": "sha256:1e9dc4194a848c95cdb1c88d81342e1670f34127b71dc879e39c142ea7172441",
-          "download_count": 1149,
+          "download_count": 1150,
           "created_at": "2026-09-10T20:38:17Z",
           "updated_at": "2026-09-10T20:38:38Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn_3-3.0.0%2Bcu130torch2.14gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -11334,7 +11334,7 @@
           "state": "uploaded",
           "size": 402753041,
           "digest": "sha256:3934f6a7a49d4c9cc868cf466793bdf20c33f5373b7b9119243afc4d9cc05ef6",
-          "download_count": 15,
+          "download_count": 16,
           "created_at": "2026-09-10T19:41:49Z",
           "updated_at": "2026-09-10T19:42:15Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn_3-3.0.0%2Bcu132torch2.14gite2743ab-cp39-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -11413,7 +11413,7 @@
           "state": "uploaded",
           "size": 114579184,
           "digest": "sha256:247ff21e32a7844b491c043c82f04a5513db841db2812f16561eeb5138d39dfc",
-          "download_count": 118,
+          "download_count": 119,
           "created_at": "2026-07-26T10:45:37Z",
           "updated_at": "2026-07-26T10:45:40Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.52/flash_attn-2.8.3%2Bcu126torch2.13-cp310-cp310-win_amd64.whl"
@@ -11485,7 +11485,7 @@
           "state": "uploaded",
           "size": 114581437,
           "digest": "sha256:51e15c8f887d07b1c99dfd653f8c1ea6c2c829ab75212863683348bc902df8da",
-          "download_count": 537,
+          "download_count": 543,
           "created_at": "2026-07-26T10:33:14Z",
           "updated_at": "2026-07-26T10:33:19Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.52/flash_attn-2.8.3%2Bcu126torch2.13-cp312-cp312-win_amd64.whl"
@@ -11557,7 +11557,7 @@
           "state": "uploaded",
           "size": 114650481,
           "digest": "sha256:df680bc3e282fdb43cbef218de215d2c3ced5811a89fe151ae73fd0d034fdaf7",
-          "download_count": 109,
+          "download_count": 111,
           "created_at": "2026-07-26T10:40:54Z",
           "updated_at": "2026-07-26T10:40:59Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.52/flash_attn-2.8.3%2Bcu126torch2.13-cp314-cp314-win_amd64.whl"
@@ -11665,7 +11665,7 @@
           "state": "uploaded",
           "size": 239352186,
           "digest": "sha256:048a26d824861261faf305f6159fff0ffd6ac145a8ea6f3ebfc5ae3500402cd9",
-          "download_count": 37311,
+          "download_count": 37596,
           "created_at": "2026-07-26T14:10:58Z",
           "updated_at": "2026-07-26T14:11:06Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.52/flash_attn-2.8.3%2Bcu130torch2.13-cp312-cp312-win_amd64.whl"
@@ -11701,7 +11701,7 @@
           "state": "uploaded",
           "size": 239351917,
           "digest": "sha256:64fcbb7cd2342f2d0198477a08cc504e7ec453b6eb233cf2f76a2658b84cc7c1",
-          "download_count": 9138,
+          "download_count": 9141,
           "created_at": "2026-07-26T14:08:22Z",
           "updated_at": "2026-07-26T14:08:28Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.52/flash_attn-2.8.3%2Bcu130torch2.13-cp313-cp313-win_amd64.whl"
@@ -11881,7 +11881,7 @@
           "state": "uploaded",
           "size": 241168731,
           "digest": "sha256:9bb27f98a92f7299163372f30a3371ead04430641e3fb610ba0df3290f8a62e2",
-          "download_count": 5618,
+          "download_count": 5814,
           "created_at": "2026-07-26T13:34:38Z",
           "updated_at": "2026-07-26T13:34:44Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.52/flash_attn-2.8.3%2Bcu132torch2.13-cp313-cp313-win_amd64.whl"
@@ -11917,7 +11917,7 @@
           "state": "uploaded",
           "size": 240902440,
           "digest": "sha256:7937980700ffd1053f3e0b7e535a433de25a1e0ab52cb04e2e53978523b42167",
-          "download_count": 1405,
+          "download_count": 1412,
           "created_at": "2026-07-26T14:16:43Z",
           "updated_at": "2026-07-26T14:16:49Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.52/flash_attn-2.8.3%2Bcu132torch2.13-cp314-cp314-win_amd64.whl"
@@ -12025,7 +12025,7 @@
           "state": "uploaded",
           "size": 384397535,
           "digest": "sha256:dca8702d347521edaacd4d87ad4f484a35dbaaf9819b46b31bdfff624ed03b5d",
-          "download_count": 93,
+          "download_count": 94,
           "created_at": "2026-07-26T18:24:04Z",
           "updated_at": "2026-07-26T18:24:12Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.52/flash_attn_3-3.0.0%2Bcu132torch2.13gite2743ab-cp39-abi3-win_amd64.whl"
@@ -12980,7 +12980,7 @@
           "state": "uploaded",
           "size": 244314440,
           "digest": "sha256:51fc992a925e70b8d4a0ecbce3ec7fb7a7613cd6cef6fb84672539707e3bf9fa",
-          "download_count": 7014,
+          "download_count": 7216,
           "created_at": "2026-07-21T18:26:48Z",
           "updated_at": "2026-07-21T18:26:56Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.49/flash_attn-2.8.3%2Bcu132torch2.13-cp313-cp313-linux_aarch64.whl"
@@ -13323,7 +13323,7 @@
           "state": "uploaded",
           "size": 242493692,
           "digest": "sha256:7688c302fd99f3cb3187cff8336500d17d455f49591ed687932d4f785e3bcb3b",
-          "download_count": 99010,
+          "download_count": 99163,
           "created_at": "2026-07-13T21:50:32Z",
           "updated_at": "2026-07-13T21:50:39Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.48/flash_attn-2.8.3%2Bcu130torch2.13-cp312-cp312-linux_aarch64.whl"
@@ -13359,7 +13359,7 @@
           "state": "uploaded",
           "size": 242495157,
           "digest": "sha256:4a2d31a39545922f88d7f940819e0424188667d75e516b3c2788694894be6063",
-          "download_count": 581,
+          "download_count": 586,
           "created_at": "2026-07-13T21:51:28Z",
           "updated_at": "2026-07-13T21:51:35Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.48/flash_attn-2.8.3%2Bcu130torch2.13-cp312-cp312-manylinux_2_34_aarch64.whl"
@@ -13738,7 +13738,7 @@
           "state": "uploaded",
           "size": 185335820,
           "digest": "sha256:3b58ba61fb73cc0b032aee32654886cb46e1e0e2dd49a1381c69de991a175b12",
-          "download_count": 30,
+          "download_count": 32,
           "created_at": "2026-07-11T15:10:26Z",
           "updated_at": "2026-07-11T15:10:34Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.6.3%2Bcu126torch2.13-cp310-cp310-linux_x86_64.whl"
@@ -15610,7 +15610,7 @@
           "state": "uploaded",
           "size": 371311589,
           "digest": "sha256:4389867c27eedbafaf381790f88120ac8fa13a4e51fd7800263c191da6ace414",
-          "download_count": 843,
+          "download_count": 880,
           "created_at": "2026-07-11T23:02:52Z",
           "updated_at": "2026-07-11T23:03:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.7.4%2Bcu130torch2.13-cp312-cp312-linux_x86_64.whl"
@@ -16438,7 +16438,7 @@
           "state": "uploaded",
           "size": 117038489,
           "digest": "sha256:ef1b079eb61d21bef00fe405883ba7adddb42087e55c753191d62a702ff46e04",
-          "download_count": 72,
+          "download_count": 73,
           "created_at": "2026-07-11T14:22:09Z",
           "updated_at": "2026-07-11T14:22:15Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu126torch2.13-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -16474,7 +16474,7 @@
           "state": "uploaded",
           "size": 117036156,
           "digest": "sha256:41806f85fae421e0b0e70edde3121fd7126126aeba610fefa5d1b6cff88197af",
-          "download_count": 39687,
+          "download_count": 40508,
           "created_at": "2026-07-13T03:13:14Z",
           "updated_at": "2026-07-13T03:13:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu126torch2.13-cp312-cp312-linux_x86_64.whl"
@@ -16834,7 +16834,7 @@
           "state": "uploaded",
           "size": 242530669,
           "digest": "sha256:4f04802f6769987cf8e6bd8ed54216049ff021827c175798cf7b60d7557bc375",
-          "download_count": 55140,
+          "download_count": 55246,
           "created_at": "2026-07-12T01:35:15Z",
           "updated_at": "2026-07-12T01:35:26Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu130torch2.13-cp311-cp311-linux_x86_64.whl"
@@ -16870,7 +16870,7 @@
           "state": "uploaded",
           "size": 242532142,
           "digest": "sha256:15e1b2dc7b984f0a579436a19a0092af650e32550eb8837a4df8c78b914e0536",
-          "download_count": 13256,
+          "download_count": 13284,
           "created_at": "2026-07-12T01:36:34Z",
           "updated_at": "2026-07-12T01:36:46Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu130torch2.13-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -16906,7 +16906,7 @@
           "state": "uploaded",
           "size": 242531524,
           "digest": "sha256:c65d762d24b7dd1ea8dbd9f5a98708fa8abbfd8f33f46bfc6123e76f1e174d3f",
-          "download_count": 186216,
+          "download_count": 186616,
           "created_at": "2026-07-13T10:25:01Z",
           "updated_at": "2026-07-13T10:25:15Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu130torch2.13-cp312-cp312-linux_x86_64.whl"
@@ -16942,7 +16942,7 @@
           "state": "uploaded",
           "size": 242532995,
           "digest": "sha256:48181bc891c9907812403656361af7a9bf0666a057ae67b3791ef74745814207",
-          "download_count": 16304,
+          "download_count": 16794,
           "created_at": "2026-07-13T10:25:59Z",
           "updated_at": "2026-07-13T10:26:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu130torch2.13-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -16978,7 +16978,7 @@
           "state": "uploaded",
           "size": 242531317,
           "digest": "sha256:e94192fd67ef7dda62052a62c3f11c33b336a93b2085d6342d1fdaa4cf86f201",
-          "download_count": 42921,
+          "download_count": 43968,
           "created_at": "2026-07-12T02:21:01Z",
           "updated_at": "2026-07-12T02:21:11Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu130torch2.13-cp313-cp313-linux_x86_64.whl"
@@ -17014,7 +17014,7 @@
           "state": "uploaded",
           "size": 242532790,
           "digest": "sha256:ae56b506d808c479702887d2f3c991a41dd55f75041ee62194fa5a11b8690c12",
-          "download_count": 1295,
+          "download_count": 1296,
           "created_at": "2026-07-12T02:22:18Z",
           "updated_at": "2026-07-12T02:22:28Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu130torch2.13-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -17050,7 +17050,7 @@
           "state": "uploaded",
           "size": 242532150,
           "digest": "sha256:139556059163206ca1d6782d7b5eea41fc86e3f3f35eb677e4a2ac2c8b1a0ea7",
-          "download_count": 5570,
+          "download_count": 5625,
           "created_at": "2026-07-12T05:42:22Z",
           "updated_at": "2026-07-12T05:42:33Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu130torch2.13-cp314-cp314-linux_x86_64.whl"
@@ -17086,7 +17086,7 @@
           "state": "uploaded",
           "size": 242533627,
           "digest": "sha256:94e671a6215e5bcfab1b4e7aca9b7be59cf94269112919edccb025b0fe01895f",
-          "download_count": 6958,
+          "download_count": 8584,
           "created_at": "2026-07-12T05:43:40Z",
           "updated_at": "2026-07-12T05:43:52Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu130torch2.13-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -17374,7 +17374,7 @@
           "state": "uploaded",
           "size": 244132252,
           "digest": "sha256:ae93556fe193d4b56a902d4407cfe4814509c1a97ccc1b61db7cf92331d4095b",
-          "download_count": 1588,
+          "download_count": 1618,
           "created_at": "2026-07-13T11:35:58Z",
           "updated_at": "2026-07-13T11:36:15Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu132torch2.13-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -17410,7 +17410,7 @@
           "state": "uploaded",
           "size": 244133353,
           "digest": "sha256:d3d19fd66a3b164b8070434978fd3ed454a745eb3021e600737afaec58398078",
-          "download_count": 8463,
+          "download_count": 8669,
           "created_at": "2026-07-11T20:22:10Z",
           "updated_at": "2026-07-11T20:22:21Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu132torch2.13-cp313-cp313-linux_x86_64.whl"
@@ -17446,7 +17446,7 @@
           "state": "uploaded",
           "size": 244134825,
           "digest": "sha256:44d6b51e2d2b930c90fad917e46ac16c3d975ff6422be31af6592827dc01362e",
-          "download_count": 124,
+          "download_count": 125,
           "created_at": "2026-07-11T20:23:29Z",
           "updated_at": "2026-07-11T20:23:43Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3%2Bcu132torch2.13-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -17626,7 +17626,7 @@
           "state": "uploaded",
           "size": 442218870,
           "digest": "sha256:c73b750268d7ee82122f704cd0162d0f0bc990655e0340a9cbf32b1f4a9a1faa",
-          "download_count": 7702,
+          "download_count": 7730,
           "created_at": "2026-07-13T14:44:15Z",
           "updated_at": "2026-07-13T14:44:33Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn_3-3.0.0%2Bcu126torch2.13gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -17698,7 +17698,7 @@
           "state": "uploaded",
           "size": 402518958,
           "digest": "sha256:aa83d79967c4fe2324da2ce6e80347ce5e374f8b46a19ad84c1fa95aad4a2078",
-          "download_count": 22802,
+          "download_count": 22812,
           "created_at": "2026-07-13T20:22:14Z",
           "updated_at": "2026-07-13T20:22:37Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn_3-3.0.0%2Bcu130torch2.13gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -17734,7 +17734,7 @@
           "state": "uploaded",
           "size": 402519267,
           "digest": "sha256:c8c10a6dc6bb49c3b86467d0093ff5e1dcb8fc8047a3cc7ddadb60cb4fa33921",
-          "download_count": 1060,
+          "download_count": 1069,
           "created_at": "2026-07-13T20:23:36Z",
           "updated_at": "2026-07-13T20:24:01Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn_3-3.0.0%2Bcu130torch2.13gite2743ab-cp39-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -17806,7 +17806,7 @@
           "state": "uploaded",
           "size": 402621379,
           "digest": "sha256:d278ca1ba1c6544387be56d9f5be37177d6443b625546810af63316760bfcbf0",
-          "download_count": 1486,
+          "download_count": 1516,
           "created_at": "2026-07-13T19:36:20Z",
           "updated_at": "2026-07-13T19:36:39Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn_3-3.0.0%2Bcu132torch2.13gite2743ab-cp39-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -25416,7 +25416,7 @@
           "state": "uploaded",
           "size": 114738086,
           "digest": "sha256:07064a26774753ee58f0a878d17cc0165860995725f836360493d68d98282cc3",
-          "download_count": 7,
+          "download_count": 8,
           "created_at": "2026-06-01T06:03:42Z",
           "updated_at": "2026-06-01T06:03:49Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.28/flash_attn-2.8.3%2Bcu126torch2.9-cp314-cp314-win_amd64.whl"
@@ -25452,7 +25452,7 @@
           "state": "uploaded",
           "size": 250729948,
           "digest": "sha256:1dcb69d150658ad65ad5299a2789bc49302099db05fd64848b86e6f6a412a52d",
-          "download_count": 277,
+          "download_count": 279,
           "created_at": "2026-05-31T17:07:16Z",
           "updated_at": "2026-05-31T17:07:32Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.28/flash_attn-2.8.3%2Bcu128torch2.10-cp312-cp312-win_amd64.whl"
@@ -25596,7 +25596,7 @@
           "state": "uploaded",
           "size": 239438699,
           "digest": "sha256:72e75a4c557bfd45ea160e1568a5f4c21f92282b108e5b913d52411dd388fa6e",
-          "download_count": 631,
+          "download_count": 633,
           "created_at": "2026-06-01T04:52:41Z",
           "updated_at": "2026-06-01T04:52:56Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.28/flash_attn-2.8.3%2Bcu130torch2.10-cp312-cp312-win_amd64.whl"
@@ -26733,7 +26733,7 @@
           "state": "uploaded",
           "size": 239438496,
           "digest": "sha256:9785f431f5504dce39869e8bea394219034d668f602bfcfa283fa0b588c74dcf",
-          "download_count": 2310,
+          "download_count": 2312,
           "created_at": "2026-05-27T10:28:44Z",
           "updated_at": "2026-05-27T10:29:00Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.25/flash_attn-2.8.3%2Bcu130torch2.12-cp313-cp313-win_amd64.whl"
@@ -26805,7 +26805,7 @@
           "state": "uploaded",
           "size": 241032427,
           "digest": "sha256:b8acd82e3a0c846e4993a47196500e5d0c8462b21703c442a214a2687731d555",
-          "download_count": 29086,
+          "download_count": 29328,
           "created_at": "2026-05-26T17:57:24Z",
           "updated_at": "2026-05-26T17:57:40Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.25/flash_attn-2.8.3%2Bcu132torch2.12-cp313-cp313-win_amd64.whl"
@@ -29063,7 +29063,7 @@
           "state": "uploaded",
           "size": 179284169,
           "digest": "sha256:1a56bc81d9307d53e16eb430e6086568401e896dafb911d7827910bbb86ae1e0",
-          "download_count": 4,
+          "download_count": 5,
           "created_at": "2026-05-23T08:46:25Z",
           "updated_at": "2026-05-23T08:46:31Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.22/flash_attn-2.6.3%2Bcu132torch2.12-cp310-cp310-linux_aarch64.whl"
@@ -30611,7 +30611,7 @@
           "state": "uploaded",
           "size": 116747615,
           "digest": "sha256:8e393e5717494f957751e327615b31bc1424ce4965225e528ac1dac85faf00c5",
-          "download_count": 86,
+          "download_count": 87,
           "created_at": "2026-05-23T12:04:37Z",
           "updated_at": "2026-05-23T12:04:42Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.22/flash_attn-2.8.3%2Bcu126torch2.12-cp312-cp312-linux_aarch64.whl"
@@ -30971,7 +30971,7 @@
           "state": "uploaded",
           "size": 253440975,
           "digest": "sha256:60331d8bd46aa7a5b708976b76586138e807e6c83289b7bf2b1a688fa5f92bad",
-          "download_count": 39962,
+          "download_count": 39964,
           "created_at": "2026-05-23T09:29:41Z",
           "updated_at": "2026-05-23T09:29:49Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.22/flash_attn-2.8.3%2Bcu128torch2.11-cp312-cp312-linux_aarch64.whl"
@@ -31043,7 +31043,7 @@
           "state": "uploaded",
           "size": 253437204,
           "digest": "sha256:c98669ef4bfb1112e745794be40dc5e463e128c399af3d93497da1cf0aa4557b",
-          "download_count": 2070,
+          "download_count": 2105,
           "created_at": "2026-05-23T15:11:31Z",
           "updated_at": "2026-05-23T15:11:41Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.22/flash_attn-2.8.3%2Bcu128torch2.11-cp313-cp313-linux_aarch64.whl"
@@ -31259,7 +31259,7 @@
           "state": "uploaded",
           "size": 242333871,
           "digest": "sha256:46b44291b570f5c9fefaa489ba1ac1c2b8d7601af5e5bc15c07d4d1f342f4911",
-          "download_count": 185,
+          "download_count": 189,
           "created_at": "2026-05-23T09:13:57Z",
           "updated_at": "2026-05-23T09:14:06Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.22/flash_attn-2.8.3%2Bcu130torch2.11-cp311-cp311-linux_aarch64.whl"
@@ -31331,7 +31331,7 @@
           "state": "uploaded",
           "size": 242333643,
           "digest": "sha256:411088e8e08a8949b3e7f84211068ffbcc6bc1ce591506a7cc3b559c2445f3f9",
-          "download_count": 56613,
+          "download_count": 56631,
           "created_at": "2026-05-23T14:07:25Z",
           "updated_at": "2026-05-23T14:07:39Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.22/flash_attn-2.8.3%2Bcu130torch2.11-cp312-cp312-linux_aarch64.whl"
@@ -31691,7 +31691,7 @@
           "state": "uploaded",
           "size": 242333202,
           "digest": "sha256:3274144f92481df3d7deefae087ed5449b06389507de1f97d9b8109e053c6ff3",
-          "download_count": 3182,
+          "download_count": 3183,
           "created_at": "2026-05-23T13:40:57Z",
           "updated_at": "2026-05-23T13:41:04Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.22/flash_attn-2.8.3%2Bcu130torch2.12-cp312-cp312-linux_aarch64.whl"
@@ -32123,7 +32123,7 @@
           "state": "uploaded",
           "size": 243933894,
           "digest": "sha256:34304ebe2047de9ec400baf7633431033602a05e5297a32f23d6bc2d674254aa",
-          "download_count": 19198,
+          "download_count": 19409,
           "created_at": "2026-05-23T10:00:43Z",
           "updated_at": "2026-05-23T10:00:50Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.22/flash_attn-2.8.3%2Bcu132torch2.12-cp313-cp313-linux_aarch64.whl"
@@ -35137,7 +35137,7 @@
           "state": "uploaded",
           "size": 242332185,
           "digest": "sha256:4ed7b2f7f577ec1176c1ae47186114572dfb5b7fa05ae4fe9462450a041606e3",
-          "download_count": 216918,
+          "download_count": 216941,
           "created_at": "2026-05-18T18:29:20Z",
           "updated_at": "2026-05-18T18:29:31Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.20/flash_attn-2.8.3%2Bcu130torch2.11-cp313-cp313-linux_aarch64.whl"
@@ -35336,7 +35336,7 @@
           "state": "uploaded",
           "size": 402521259,
           "digest": "sha256:0a2e3bdbf7aac752d3d60321b1aee40573af613fbb9521fd3763dd4c2dd05ca7",
-          "download_count": 4735,
+          "download_count": 4741,
           "created_at": "2026-05-19T03:55:30Z",
           "updated_at": "2026-05-19T03:55:48Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.18/flash_attn_3-3.0.0%2Bcu130torch2.12gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -35372,7 +35372,7 @@
           "state": "uploaded",
           "size": 402521568,
           "digest": "sha256:a8b31a27c23acaac33ae2ffa491ab8e374a1467a7cc593d0c97e152aaab5d757",
-          "download_count": 247,
+          "download_count": 248,
           "created_at": "2026-05-19T03:57:22Z",
           "updated_at": "2026-05-19T03:57:42Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.18/flash_attn_3-3.0.0%2Bcu130torch2.12gite2743ab-cp39-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -36243,7 +36243,7 @@
           "state": "uploaded",
           "size": 178947825,
           "digest": "sha256:222b011a1a1863348f0b568071b42f21cf221c7446a8b70f0d600a6c0b2e0fe5",
-          "download_count": 861,
+          "download_count": 863,
           "created_at": "2026-05-14T10:52:01Z",
           "updated_at": "2026-05-14T10:52:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.6.3%2Bcu130torch2.12-cp313-cp313-linux_x86_64.whl"
@@ -36711,7 +36711,7 @@
           "state": "uploaded",
           "size": 179381207,
           "digest": "sha256:ba674d3a8e232afb7c7bd17c36ca6d4037157c503d44f7388dbd5c6b7f00932c",
-          "download_count": 126,
+          "download_count": 127,
           "created_at": "2026-05-13T19:21:40Z",
           "updated_at": "2026-05-13T19:21:50Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.6.3%2Bcu132torch2.12-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -37683,7 +37683,7 @@
           "state": "uploaded",
           "size": 371147239,
           "digest": "sha256:3d8650c30ab22bfb506b0523b295911ecc755f8c02f23d0f9a0fabf992c42864",
-          "download_count": 37,
+          "download_count": 38,
           "created_at": "2026-05-15T17:44:41Z",
           "updated_at": "2026-05-15T17:44:58Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.7.4%2Bcu130torch2.12-cp312-cp312-linux_x86_64.whl"
@@ -38691,7 +38691,7 @@
           "state": "uploaded",
           "size": 116880508,
           "digest": "sha256:835b7fbfba792baf7414188a49fa14340620cc565aa2de9479a0a1ca179b8394",
-          "download_count": 768,
+          "download_count": 772,
           "created_at": "2026-05-13T20:31:56Z",
           "updated_at": "2026-05-13T20:32:05Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.8.3%2Bcu126torch2.12-cp312-cp312-linux_x86_64.whl"
@@ -38907,7 +38907,7 @@
           "state": "uploaded",
           "size": 116878248,
           "digest": "sha256:1c599ab718651adaa6c7246ade61fecbd3934208a9c7378c06ff482cbb8434d5",
-          "download_count": 108,
+          "download_count": 109,
           "created_at": "2026-05-14T07:39:48Z",
           "updated_at": "2026-05-14T07:39:56Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.8.3%2Bcu126torch2.12-cp314-cp314-linux_x86_64.whl"
@@ -39123,7 +39123,7 @@
           "state": "uploaded",
           "size": 242361284,
           "digest": "sha256:ba56c47a7553f3833c2f6db01340545256542736d1a664c0e229a2b31b372995",
-          "download_count": 16022,
+          "download_count": 16053,
           "created_at": "2026-05-13T21:40:44Z",
           "updated_at": "2026-05-13T21:40:56Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.8.3%2Bcu130torch2.12-cp311-cp311-linux_x86_64.whl"
@@ -39195,7 +39195,7 @@
           "state": "uploaded",
           "size": 242367970,
           "digest": "sha256:1c0a88bbccf34378a24b580dc55b2e6b852ced1486510ba03bd309ef36a018e5",
-          "download_count": 15397,
+          "download_count": 15406,
           "created_at": "2026-05-15T16:40:11Z",
           "updated_at": "2026-05-15T16:40:25Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.8.3%2Bcu130torch2.12-cp312-cp312-linux_x86_64.whl"
@@ -39267,7 +39267,7 @@
           "state": "uploaded",
           "size": 242368454,
           "digest": "sha256:65396c44e7e4ad10d7a427eccdd7ddaca6ea3dde148dd5ea5cac15a00bc089ae",
-          "download_count": 10458,
+          "download_count": 10472,
           "created_at": "2026-05-15T14:38:30Z",
           "updated_at": "2026-05-15T14:38:42Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.8.3%2Bcu130torch2.12-cp313-cp313-linux_x86_64.whl"
@@ -39303,7 +39303,7 @@
           "state": "uploaded",
           "size": 242369751,
           "digest": "sha256:40355cae9ea66fa3ed05600b44de4677efb69e340cbb44e815e15f911e9784a7",
-          "download_count": 580,
+          "download_count": 581,
           "created_at": "2026-05-15T14:39:54Z",
           "updated_at": "2026-05-15T14:40:10Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.8.3%2Bcu130torch2.12-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -39699,7 +39699,7 @@
           "state": "uploaded",
           "size": 243963938,
           "digest": "sha256:875c1a10d3659deb5484496bfd66aa9149dd3012801fcbbac0bfefaa57ccc4d1",
-          "download_count": 6144,
+          "download_count": 6187,
           "created_at": "2026-05-15T13:54:22Z",
           "updated_at": "2026-05-15T13:54:34Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.8.3%2Bcu132torch2.12-cp312-cp312-linux_x86_64.whl"
@@ -39735,7 +39735,7 @@
           "state": "uploaded",
           "size": 243965234,
           "digest": "sha256:eee0e90868426cc3dd893f9ba2bca21fadbb878f934433ea9418c28bf223f193",
-          "download_count": 446,
+          "download_count": 447,
           "created_at": "2026-05-15T13:55:45Z",
           "updated_at": "2026-05-15T13:55:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.8.3%2Bcu132torch2.12-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -39771,7 +39771,7 @@
           "state": "uploaded",
           "size": 243963836,
           "digest": "sha256:f42938baa6928477426435bd479fe62b27b12b9fe0cc54019e43a3637c1a5cf6",
-          "download_count": 35070,
+          "download_count": 35286,
           "created_at": "2026-05-13T21:02:38Z",
           "updated_at": "2026-05-13T21:02:55Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.17/flash_attn-2.8.3%2Bcu132torch2.12-cp313-cp313-linux_x86_64.whl"
@@ -40574,7 +40574,7 @@
           "state": "uploaded",
           "size": 398955439,
           "digest": "sha256:32856f3fae042b90300452ba8df7159d6263b289f1bf162321d964b2058cdd48",
-          "download_count": 217011,
+          "download_count": 217034,
           "created_at": "2026-04-14T08:26:05Z",
           "updated_at": "2026-04-14T08:26:30Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.11/flash_attn_3-3.0.0%2Bcu130torch2.11gite2743ab-cp39-abi3-linux_aarch64.whl"
@@ -41207,7 +41207,7 @@
           "state": "uploaded",
           "size": 250730469,
           "digest": "sha256:2a3268e5e50dbf332f21c155a74d1707bd3b7c2e435a460ff9c05aa337cf8f7e",
-          "download_count": 6594,
+          "download_count": 6602,
           "created_at": "2026-03-31T22:33:31Z",
           "updated_at": "2026-03-31T22:33:48Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.6/flash_attn-2.8.3%2Bcu128torch2.11-cp312-cp312-win_amd64.whl"
@@ -41243,7 +41243,7 @@
           "state": "uploaded",
           "size": 250730533,
           "digest": "sha256:b30d326aa91554e38af049cbafb164a1ebd9e3d42ed471ed4c089a63787d1351",
-          "download_count": 680,
+          "download_count": 682,
           "created_at": "2026-04-03T08:20:49Z",
           "updated_at": "2026-04-03T08:21:05Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.6/flash_attn-2.8.3%2Bcu128torch2.11-cp313-cp313-win_amd64.whl"
@@ -41315,7 +41315,7 @@
           "state": "uploaded",
           "size": 239439046,
           "digest": "sha256:bc117b2517ffb845540ecbe49df0a77f31e177acd4cbd18859038890b772a0ef",
-          "download_count": 1152,
+          "download_count": 1153,
           "created_at": "2026-03-31T02:17:58Z",
           "updated_at": "2026-03-31T02:18:15Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.6/flash_attn-2.8.3%2Bcu130torch2.11-cp310-cp310-win_amd64.whl"
@@ -41387,7 +41387,7 @@
           "state": "uploaded",
           "size": 239440730,
           "digest": "sha256:c779503a38ec91f8fed4cfd8b3446c1d1724df03fad13dad3997dc5fbed5f5fd",
-          "download_count": 14459,
+          "download_count": 14526,
           "created_at": "2026-04-01T13:23:36Z",
           "updated_at": "2026-04-01T13:23:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.6/flash_attn-2.8.3%2Bcu130torch2.11-cp312-cp312-win_amd64.whl"
@@ -41423,7 +41423,7 @@
           "state": "uploaded",
           "size": 239441217,
           "digest": "sha256:5946f2f731572df89c1dba4429e504b9f3d20a6275a67182dc0d738f0a16aa9d",
-          "download_count": 69967,
+          "download_count": 69977,
           "created_at": "2026-04-02T05:58:38Z",
           "updated_at": "2026-04-02T05:58:55Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.6/flash_attn-2.8.3%2Bcu130torch2.11-cp313-cp313-win_amd64.whl"
@@ -41766,7 +41766,7 @@
           "state": "uploaded",
           "size": 185181342,
           "digest": "sha256:7db1c066026394a44c71c6aa013e9e05b74976be1ff912139f04b3eca9e040f5",
-          "download_count": 5511,
+          "download_count": 5512,
           "created_at": "2026-03-25T17:29:10Z",
           "updated_at": "2026-03-25T17:29:22Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.6.3%2Bcu126torch2.11-cp312-cp312-linux_x86_64.whl"
@@ -43494,7 +43494,7 @@
           "state": "uploaded",
           "size": 406066667,
           "digest": "sha256:fc35976422e02d5d768db9ad0ad7a5b1c12d199ee29feeac30dda322549d7497",
-          "download_count": 1110,
+          "download_count": 1140,
           "created_at": "2026-03-25T03:52:33Z",
           "updated_at": "2026-03-25T03:52:58Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.7.4%2Bcu128torch2.11-cp313-cp313-linux_x86_64.whl"
@@ -43782,7 +43782,7 @@
           "state": "uploaded",
           "size": 371146011,
           "digest": "sha256:b70259c63646b8d8e25d301c7de828be828454e983afb03fcefe439eb0c1d5f3",
-          "download_count": 139,
+          "download_count": 145,
           "created_at": "2026-03-25T00:31:34Z",
           "updated_at": "2026-03-25T00:31:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.7.4%2Bcu130torch2.11-cp312-cp312-linux_x86_64.whl"
@@ -43854,7 +43854,7 @@
           "state": "uploaded",
           "size": 371147769,
           "digest": "sha256:a51721f88aab890c70dc49ce34162b152ec2cef9cc1807a0a527a0c13e5253ef",
-          "download_count": 36,
+          "download_count": 40,
           "created_at": "2026-03-25T02:11:57Z",
           "updated_at": "2026-03-25T02:12:15Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.7.4%2Bcu130torch2.11-cp313-cp313-linux_x86_64.whl"
@@ -44214,7 +44214,7 @@
           "state": "uploaded",
           "size": 116871719,
           "digest": "sha256:e227d6fe8a1eeedd3e5ca75d06e7e3fd2a7666181d96d9ce92694c92ffed3759",
-          "download_count": 5069,
+          "download_count": 5072,
           "created_at": "2026-03-26T00:23:16Z",
           "updated_at": "2026-03-26T00:23:22Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu126torch2.11-cp312-cp312-linux_x86_64.whl"
@@ -44502,7 +44502,7 @@
           "state": "uploaded",
           "size": 253553287,
           "digest": "sha256:c231b74dc08217ea64226bda3e8f29853f09495644e379a823709da270e90ebd",
-          "download_count": 7869,
+          "download_count": 7870,
           "created_at": "2026-03-25T13:45:42Z",
           "updated_at": "2026-03-25T13:45:58Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu128torch2.11-cp310-cp310-linux_x86_64.whl"
@@ -44538,7 +44538,7 @@
           "state": "uploaded",
           "size": 253554584,
           "digest": "sha256:22a70ef2690e3c72b896897bc5a7d889dbc20ecd1ddfb1a1ee86f3855638648c",
-          "download_count": 335,
+          "download_count": 337,
           "created_at": "2026-03-25T13:46:50Z",
           "updated_at": "2026-03-25T13:47:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu128torch2.11-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -44574,7 +44574,7 @@
           "state": "uploaded",
           "size": 253565590,
           "digest": "sha256:994711e6dd6665a2ff6c94ca54b8ba147a2b413b1ef5a53d0504d50ea175f838",
-          "download_count": 21584,
+          "download_count": 21799,
           "created_at": "2026-03-24T15:05:29Z",
           "updated_at": "2026-03-24T15:05:40Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu128torch2.11-cp311-cp311-linux_x86_64.whl"
@@ -44646,7 +44646,7 @@
           "state": "uploaded",
           "size": 253571348,
           "digest": "sha256:a16162f436286cc03ebbfb174c0853343ed98ae13c37abf1042947668ec40549",
-          "download_count": 487762,
+          "download_count": 487944,
           "created_at": "2026-03-24T23:21:18Z",
           "updated_at": "2026-03-24T23:21:30Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu128torch2.11-cp312-cp312-linux_x86_64.whl"
@@ -44682,7 +44682,7 @@
           "state": "uploaded",
           "size": 253572646,
           "digest": "sha256:0116722426785d44ebf20a0b01c57229b0b19f2316426e257dc3c453a4ac1da7",
-          "download_count": 72344,
+          "download_count": 72537,
           "created_at": "2026-03-24T23:22:46Z",
           "updated_at": "2026-03-24T23:22:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu128torch2.11-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -44718,7 +44718,7 @@
           "state": "uploaded",
           "size": 253572826,
           "digest": "sha256:77187e6624e7027869812aff3a989eae69a95e59d0098a45bf867782779f798c",
-          "download_count": 13498,
+          "download_count": 13534,
           "created_at": "2026-03-24T12:09:00Z",
           "updated_at": "2026-03-24T12:09:11Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu128torch2.11-cp313-cp313-linux_x86_64.whl"
@@ -44754,7 +44754,7 @@
           "state": "uploaded",
           "size": 253574122,
           "digest": "sha256:479252fc18a92e3a712b25b43373808a6bd7865ac45c68b511bc5868a49b39e9",
-          "download_count": 6097,
+          "download_count": 6098,
           "created_at": "2026-03-24T12:10:21Z",
           "updated_at": "2026-03-24T12:10:34Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu128torch2.11-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -44826,7 +44826,7 @@
           "state": "uploaded",
           "size": 253572317,
           "digest": "sha256:4c6eaaf6f4ee8a8489123c1313c4345e05ca07078a1e83ad0f0f13c616c68b8f",
-          "download_count": 25,
+          "download_count": 26,
           "created_at": "2026-03-24T09:43:43Z",
           "updated_at": "2026-03-24T09:44:08Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu128torch2.11-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -44934,7 +44934,7 @@
           "state": "uploaded",
           "size": 242352813,
           "digest": "sha256:89394e9fbe788097039c2fdd0e9b128d16a9ae0a4f9760dda1fc8098953b2d70",
-          "download_count": 2944,
+          "download_count": 2965,
           "created_at": "2026-03-25T18:16:20Z",
           "updated_at": "2026-03-25T18:16:32Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu130torch2.11-cp310-cp310-linux_x86_64.whl"
@@ -45006,7 +45006,7 @@
           "state": "uploaded",
           "size": 242362896,
           "digest": "sha256:8bf21c47ea042440801924f652906d4215eb199050873bc755baac4f3fe6f5da",
-          "download_count": 38578,
+          "download_count": 38612,
           "created_at": "2026-03-24T15:21:30Z",
           "updated_at": "2026-03-24T15:21:48Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu130torch2.11-cp311-cp311-linux_x86_64.whl"
@@ -45078,7 +45078,7 @@
           "state": "uploaded",
           "size": 242365039,
           "digest": "sha256:173b0e1a5d6a0becb4ce11b755605c4b20289a6d17816a00cfd7a69078c3e612",
-          "download_count": 206600,
+          "download_count": 206716,
           "created_at": "2026-03-24T22:41:43Z",
           "updated_at": "2026-03-24T22:41:53Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu130torch2.11-cp312-cp312-linux_x86_64.whl"
@@ -45114,7 +45114,7 @@
           "state": "uploaded",
           "size": 242366336,
           "digest": "sha256:f68f504a6e0e6c2c3787b23a6623d8dd1cc5ce9c0c8e5f0be6d4f4eba79a790c",
-          "download_count": 5762,
+          "download_count": 5769,
           "created_at": "2026-03-24T22:43:04Z",
           "updated_at": "2026-03-24T22:43:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu130torch2.11-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -45150,7 +45150,7 @@
           "state": "uploaded",
           "size": 242365698,
           "digest": "sha256:f4161833c5a710ab4ab409c0fbdb7a6971b46513646e07f0ff59b19cc98880b0",
-          "download_count": 247802,
+          "download_count": 247846,
           "created_at": "2026-03-25T04:30:08Z",
           "updated_at": "2026-03-25T04:30:17Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn-2.8.3%2Bcu130torch2.11-cp313-cp313-linux_x86_64.whl"
@@ -45474,7 +45474,7 @@
           "state": "uploaded",
           "size": 442157056,
           "digest": "sha256:bd8913ff82933994030af0c78ec53e88df2f8c65583a286b89dac0ad736d9b0c",
-          "download_count": 49435,
+          "download_count": 49473,
           "created_at": "2026-03-26T01:52:48Z",
           "updated_at": "2026-03-26T01:53:17Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn_3-3.0.0%2Bcu128torch2.11gite2743ab-cp39-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -45510,7 +45510,7 @@
           "state": "uploaded",
           "size": 402514718,
           "digest": "sha256:630307eef452b34b970a203b0eac032ab549f29fc214695460d7983efe42ea44",
-          "download_count": 239499,
+          "download_count": 239721,
           "created_at": "2026-03-25T23:05:51Z",
           "updated_at": "2026-03-25T23:06:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn_3-3.0.0%2Bcu130torch2.11gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -45546,7 +45546,7 @@
           "state": "uploaded",
           "size": 402515027,
           "digest": "sha256:b9a33d3f49fbe87f2e6fbff9f8159a3ac989b942878a77adbdd5ed7599e110b2",
-          "download_count": 1843,
+          "download_count": 1845,
           "created_at": "2026-03-25T23:07:18Z",
           "updated_at": "2026-03-25T23:07:44Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.4/flash_attn_3-3.0.0%2Bcu130torch2.11gite2743ab-cp39-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -45709,7 +45709,7 @@
           "state": "uploaded",
           "size": 384256895,
           "digest": "sha256:ccb8533e25736099ff2dbe304e4822f38e59353e1c3d67661b90fc2a30f9221a",
-          "download_count": 1413,
+          "download_count": 1414,
           "created_at": "2026-03-24T01:16:36Z",
           "updated_at": "2026-03-24T01:16:58Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.3/flash_attn_3-3.0.0%2Bcu130torch2.10gite2743ab-cp39-abi3-win_amd64.whl"
@@ -45872,7 +45872,7 @@
           "state": "uploaded",
           "size": 116860202,
           "digest": "sha256:a3ece51c513e69a9c0947f36507c8f5e3a5aab9c7cbba54dd6eb42e1b2bacec3",
-          "download_count": 2404,
+          "download_count": 2406,
           "created_at": "2026-03-18T22:22:05Z",
           "updated_at": "2026-03-18T22:22:11Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu126torch2.10-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -45908,7 +45908,7 @@
           "state": "uploaded",
           "size": 116873746,
           "digest": "sha256:6d543d2791727f47d52c148a23fa77631faaf918a1273e8b2863f51ed79e11b8",
-          "download_count": 296,
+          "download_count": 300,
           "created_at": "2026-03-19T02:58:38Z",
           "updated_at": "2026-03-19T02:58:48Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu126torch2.10-cp311-cp311-linux_x86_64.whl"
@@ -45944,7 +45944,7 @@
           "state": "uploaded",
           "size": 116875045,
           "digest": "sha256:2fcc74415971429bfbdf648747d08dcab13fd6f116fb652b8b3fc53109c82cfc",
-          "download_count": 219,
+          "download_count": 220,
           "created_at": "2026-03-19T02:59:13Z",
           "updated_at": "2026-03-19T02:59:21Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu126torch2.10-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -45980,7 +45980,7 @@
           "state": "uploaded",
           "size": 116875621,
           "digest": "sha256:7292eade648e9403a01c3f34c9c20595682e20c8b2c85f8ceb96243dc7a5cd02",
-          "download_count": 5202,
+          "download_count": 5203,
           "created_at": "2026-03-18T17:27:46Z",
           "updated_at": "2026-03-18T17:27:56Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu126torch2.10-cp312-cp312-linux_x86_64.whl"
@@ -46016,7 +46016,7 @@
           "state": "uploaded",
           "size": 116876920,
           "digest": "sha256:15db4707441c4d245a213876a72abae9c4f05db3d696984630f02e9428e9b138",
-          "download_count": 332,
+          "download_count": 333,
           "created_at": "2026-03-18T17:28:21Z",
           "updated_at": "2026-03-18T17:28:29Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu126torch2.10-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -46232,7 +46232,7 @@
           "state": "uploaded",
           "size": 116810760,
           "digest": "sha256:9a989653a060b1d0fec5b90fd8ea2d1650e4549152b38811d38493b7d87e0bf5",
-          "download_count": 27,
+          "download_count": 28,
           "created_at": "2026-03-18T15:06:39Z",
           "updated_at": "2026-03-18T15:06:45Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu126torch2.9-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -46340,7 +46340,7 @@
           "state": "uploaded",
           "size": 116820702,
           "digest": "sha256:4ddc7199cfde0dc6741f50f27f057c7f6ff95401dd54bd76116a04bada2cbcd9",
-          "download_count": 6686,
+          "download_count": 6688,
           "created_at": "2026-03-18T17:53:44Z",
           "updated_at": "2026-03-18T17:53:50Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu126torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -46556,7 +46556,7 @@
           "state": "uploaded",
           "size": 253556721,
           "digest": "sha256:8d4b9f6ec17b999315a302f7ea96afeaae7037ccf212fbdca008dbcfe2893edb",
-          "download_count": 1588,
+          "download_count": 1589,
           "created_at": "2026-03-18T21:38:10Z",
           "updated_at": "2026-03-18T21:38:22Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.10-cp310-cp310-linux_x86_64.whl"
@@ -46628,7 +46628,7 @@
           "state": "uploaded",
           "size": 253572153,
           "digest": "sha256:e3976faa725618328617934fb773cae337408f91569b5ca4aadcef833c523f9d",
-          "download_count": 35479,
+          "download_count": 35599,
           "created_at": "2026-03-18T20:58:20Z",
           "updated_at": "2026-03-18T20:58:32Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.10-cp311-cp311-linux_x86_64.whl"
@@ -46700,7 +46700,7 @@
           "state": "uploaded",
           "size": 253572977,
           "digest": "sha256:a58c95a080363606e691c342d47dd173b510f4c013a8c5fcb8744def12e36a0f",
-          "download_count": 606791,
+          "download_count": 609334,
           "created_at": "2026-03-18T19:28:31Z",
           "updated_at": "2026-03-18T19:28:42Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.10-cp312-cp312-linux_x86_64.whl"
@@ -46736,7 +46736,7 @@
           "state": "uploaded",
           "size": 253574276,
           "digest": "sha256:8e9c71377087f2b282c1fee570f062afbe900767974a600919b0a5416a7d4c47",
-          "download_count": 2013,
+          "download_count": 2029,
           "created_at": "2026-03-18T19:29:58Z",
           "updated_at": "2026-03-18T19:30:09Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.10-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -46772,7 +46772,7 @@
           "state": "uploaded",
           "size": 253574740,
           "digest": "sha256:eebd92a7ba3e97b4e4ad542d4f33f2a018451b92ffe87ccf6a38d00e8e3269e8",
-          "download_count": 29859,
+          "download_count": 30239,
           "created_at": "2026-03-18T23:47:14Z",
           "updated_at": "2026-03-18T23:47:25Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.10-cp313-cp313-linux_x86_64.whl"
@@ -46916,7 +46916,7 @@
           "state": "uploaded",
           "size": 253539636,
           "digest": "sha256:c6405951897401188a488792bbbf8d286f8b6783aad62a8bf7f6a9c33d3834ec",
-          "download_count": 4297,
+          "download_count": 4301,
           "created_at": "2026-03-18T20:18:18Z",
           "updated_at": "2026-03-18T20:18:45Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.9-cp310-cp310-linux_x86_64.whl"
@@ -46988,7 +46988,7 @@
           "state": "uploaded",
           "size": 253554986,
           "digest": "sha256:d4c842693349ef3e8b3b1396056003ecb9d21e94493dd1ea9ad6a2b3c6ce5c73",
-          "download_count": 7451,
+          "download_count": 7487,
           "created_at": "2026-03-19T02:08:08Z",
           "updated_at": "2026-03-19T02:08:25Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.9-cp311-cp311-linux_x86_64.whl"
@@ -47024,7 +47024,7 @@
           "state": "uploaded",
           "size": 253556285,
           "digest": "sha256:eeb8f09d652b9ad6dcbc0a167c3349dbcc82baf6d823fac4123d53f7d1b5ed32",
-          "download_count": 5149,
+          "download_count": 5153,
           "created_at": "2026-03-19T02:09:14Z",
           "updated_at": "2026-03-19T02:09:29Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.9-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -47060,7 +47060,7 @@
           "state": "uploaded",
           "size": 253556761,
           "digest": "sha256:bc9b0bf94b457fe1469ebabdf56656a2515711a893b86cd20d7085339989a5af",
-          "download_count": 10070,
+          "download_count": 10078,
           "created_at": "2026-03-19T01:07:30Z",
           "updated_at": "2026-03-19T01:07:41Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -47096,7 +47096,7 @@
           "state": "uploaded",
           "size": 253558060,
           "digest": "sha256:cbf56ce702b705525aacd097506146b24eb5c76b9f3e33eb7d0b5a6ee64117f2",
-          "download_count": 1507,
+          "download_count": 1508,
           "created_at": "2026-03-19T01:08:56Z",
           "updated_at": "2026-03-19T01:09:09Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.9-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -47132,7 +47132,7 @@
           "state": "uploaded",
           "size": 253555591,
           "digest": "sha256:14c82eda8f1616d2ef72ba229b273c330dac4a18d310d81d9d88c585b5e37f41",
-          "download_count": 13124,
+          "download_count": 13150,
           "created_at": "2026-03-19T00:26:47Z",
           "updated_at": "2026-03-19T00:26:58Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu128torch2.9-cp313-cp313-linux_x86_64.whl"
@@ -47276,7 +47276,7 @@
           "state": "uploaded",
           "size": 242355084,
           "digest": "sha256:07b9c4acdf7d4544bb5c1a61e8449288353cceede21a7d8bc062fb9cd65fe88c",
-          "download_count": 1392,
+          "download_count": 1403,
           "created_at": "2026-03-19T00:57:10Z",
           "updated_at": "2026-03-19T00:57:28Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu130torch2.10-cp310-cp310-linux_x86_64.whl"
@@ -47348,7 +47348,7 @@
           "state": "uploaded",
           "size": 242360556,
           "digest": "sha256:a90060d3a96a3f85852940af13522433867529ed66f047c25d1391aace3bb998",
-          "download_count": 2244,
+          "download_count": 2245,
           "created_at": "2026-03-18T15:53:14Z",
           "updated_at": "2026-03-18T15:53:39Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu130torch2.10-cp311-cp311-linux_x86_64.whl"
@@ -47420,7 +47420,7 @@
           "state": "uploaded",
           "size": 242362751,
           "digest": "sha256:bb67bd3c2784ffedf07a2633b18722ccdaf54eb0aba18203fc02cae9ced44977",
-          "download_count": 26993,
+          "download_count": 27033,
           "created_at": "2026-03-18T22:57:36Z",
           "updated_at": "2026-03-18T22:57:47Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu130torch2.10-cp312-cp312-linux_x86_64.whl"
@@ -47780,7 +47780,7 @@
           "state": "uploaded",
           "size": 242367825,
           "digest": "sha256:27871e2523efe6db83091989b81aa041e695c1d2b1bf9f22c5fc2c1835cdb660",
-          "download_count": 4062,
+          "download_count": 4064,
           "created_at": "2026-03-18T23:51:17Z",
           "updated_at": "2026-03-18T23:51:34Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.0/flash_attn-2.8.3%2Bcu130torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -48339,7 +48339,7 @@
           "state": "uploaded",
           "size": 442151149,
           "digest": "sha256:1dce34b8778e85c1de67e0e15c49a2ebf24bf90cd3ee17aa4ca221ae815be5ce",
-          "download_count": 32953,
+          "download_count": 32954,
           "created_at": "2026-03-03T16:24:04Z",
           "updated_at": "2026-03-03T16:24:33Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.8.2/flash_attn_3-3.0.0%2Bcu128torch2.10gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -48483,7 +48483,7 @@
           "state": "uploaded",
           "size": 442729478,
           "digest": "sha256:5b338c687c3e5f96949fd2b0e8a16113f635948fda8b5549954db2465daf451f",
-          "download_count": 1675,
+          "download_count": 1700,
           "created_at": "2026-03-03T10:34:52Z",
           "updated_at": "2026-03-03T10:35:33Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.8.2/flash_attn_3-3.0.0%2Bcu128torch2.8gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -48555,7 +48555,7 @@
           "state": "uploaded",
           "size": 442151779,
           "digest": "sha256:a1f78a7833917e24eb4f868dbced3df10aa1be46c684fec258ceb79fd23f46db",
-          "download_count": 26853,
+          "download_count": 26860,
           "created_at": "2026-03-03T18:51:22Z",
           "updated_at": "2026-03-03T18:51:51Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.8.2/flash_attn_3-3.0.0%2Bcu128torch2.9gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -48591,7 +48591,7 @@
           "state": "uploaded",
           "size": 442152084,
           "digest": "sha256:3dd1c4a3a27441023afe5a2dd13caf54202b3f41c9a1dba2124e843d7176b99a",
-          "download_count": 1749,
+          "download_count": 1752,
           "created_at": "2026-03-03T18:53:34Z",
           "updated_at": "2026-03-03T18:54:01Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.8.2/flash_attn_3-3.0.0%2Bcu128torch2.9gite2743ab-cp39-abi3-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -48898,7 +48898,7 @@
           "state": "uploaded",
           "size": 442153056,
           "digest": "sha256:5eb783ca517e7c8a3078239945293f6f2e7b7ec9634842aeae23681ee99f4a3b",
-          "download_count": 2184,
+          "download_count": 2216,
           "created_at": "2026-03-02T12:36:55Z",
           "updated_at": "2026-03-02T12:37:25Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.8.1/flash_attn_3-3.0.0%2Bcu128torch2.10gite2743ab-cp39-abi3-linux_x86_64.whl"
@@ -49860,7 +49860,7 @@
           "state": "uploaded",
           "size": 182369996,
           "digest": "sha256:281b73258339b7c8aa0688ddf3454572a691d50ac4108e7d88fcde903ac899c7",
-          "download_count": 511,
+          "download_count": 526,
           "created_at": "2026-02-01T07:42:55Z",
           "updated_at": "2026-02-01T07:43:03Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3%2Bcu124torch2.6-cp312-cp312-linux_x86_64.whl"
@@ -50652,7 +50652,7 @@
           "state": "uploaded",
           "size": 184923350,
           "digest": "sha256:85909aa24df69b530111cde4c878bb866538211911af46c21676ef48437c0307",
-          "download_count": 4346,
+          "download_count": 4378,
           "created_at": "2026-01-28T10:23:27Z",
           "updated_at": "2026-01-28T10:23:39Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3%2Bcu126torch2.7-cp310-cp310-linux_x86_64.whl"
@@ -50724,7 +50724,7 @@
           "state": "uploaded",
           "size": 184939125,
           "digest": "sha256:dc574bce983ddacd3faa2b9a0cd29bfd67f5f3b32c3c45d039af2941ea213fb5",
-          "download_count": 332,
+          "download_count": 343,
           "created_at": "2026-01-31T20:06:48Z",
           "updated_at": "2026-01-31T20:06:59Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3%2Bcu126torch2.7-cp311-cp311-linux_x86_64.whl"
@@ -50796,7 +50796,7 @@
           "state": "uploaded",
           "size": 184941999,
           "digest": "sha256:71d34c0901fac53785d4c4314b379f1fe59664e5ffb3a71e219997b2b3f11d17",
-          "download_count": 321,
+          "download_count": 324,
           "created_at": "2026-01-29T23:12:54Z",
           "updated_at": "2026-01-29T23:13:05Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3%2Bcu126torch2.7-cp312-cp312-linux_x86_64.whl"
@@ -52668,7 +52668,7 @@
           "state": "uploaded",
           "size": 186357042,
           "digest": "sha256:8943fa17c8a1f83f3c594ee9535f035ce34f60f0eadea88b7c6650baef38a889",
-          "download_count": 418,
+          "download_count": 419,
           "created_at": "2026-01-31T13:00:03Z",
           "updated_at": "2026-01-31T13:00:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3%2Bcu128torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -53028,7 +53028,7 @@
           "state": "uploaded",
           "size": 178948152,
           "digest": "sha256:3c4a3f3d771634e2ef3c96be324865aaee89ce83ed70b0b3b090611e33c83f13",
-          "download_count": 221,
+          "download_count": 222,
           "created_at": "2026-01-28T15:23:12Z",
           "updated_at": "2026-01-28T15:23:25Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3%2Bcu130torch2.10-cp312-cp312-linux_x86_64.whl"
@@ -53712,7 +53712,7 @@
           "state": "uploaded",
           "size": 186852777,
           "digest": "sha256:e940b07c1569dd56a83b4520b9e820b84ef643c8cf8636786e83434a4f3e95bd",
-          "download_count": 59,
+          "download_count": 62,
           "created_at": "2026-01-30T07:09:38Z",
           "updated_at": "2026-01-30T07:09:44Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4%2Bcu124torch2.6-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
@@ -55836,7 +55836,7 @@
           "state": "uploaded",
           "size": 405760121,
           "digest": "sha256:db50a930857c8dfb8b7fc2613b9b972b03cb684e750f09cf540eb838059d3f20",
-          "download_count": 13434,
+          "download_count": 13455,
           "created_at": "2026-01-31T13:57:12Z",
           "updated_at": "2026-01-31T13:57:35Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4%2Bcu128torch2.7-cp310-cp310-linux_x86_64.whl"
@@ -55980,7 +55980,7 @@
           "state": "uploaded",
           "size": 405769336,
           "digest": "sha256:3ebe81f795dfbf6432a938edebfeadf94902a3237e54c1ba04d75f1704e5680a",
-          "download_count": 822,
+          "download_count": 826,
           "created_at": "2026-02-01T08:40:04Z",
           "updated_at": "2026-02-01T08:40:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4%2Bcu128torch2.7-cp312-cp312-linux_x86_64.whl"
@@ -56124,7 +56124,7 @@
           "state": "uploaded",
           "size": 405770870,
           "digest": "sha256:310231dc91013467c129a30d3f677d652e534d9350d6d137f8dd4845a19dccd6",
-          "download_count": 192,
+          "download_count": 193,
           "created_at": "2026-01-30T01:04:25Z",
           "updated_at": "2026-01-30T01:04:43Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4%2Bcu128torch2.8-cp310-cp310-linux_x86_64.whl"
@@ -56196,7 +56196,7 @@
           "state": "uploaded",
           "size": 405787134,
           "digest": "sha256:fee9340dc5aa3fab5bf9a45796ad42af1db33f68b4398c1ae79dc532afcbf697",
-          "download_count": 293,
+          "download_count": 294,
           "created_at": "2026-02-02T10:52:14Z",
           "updated_at": "2026-02-02T10:52:32Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4%2Bcu128torch2.8-cp311-cp311-linux_x86_64.whl"
@@ -57132,7 +57132,7 @@
           "state": "uploaded",
           "size": 371183270,
           "digest": "sha256:47df0b537c14d4eb6080a39d2720130faead44974e0da76b89779b498cc62cbf",
-          "download_count": 42,
+          "download_count": 44,
           "created_at": "2026-02-01T06:43:25Z",
           "updated_at": "2026-02-01T06:43:39Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4%2Bcu130torch2.9-cp310-cp310-linux_x86_64.whl"
@@ -57672,7 +57672,7 @@
           "state": "uploaded",
           "size": 115222541,
           "digest": "sha256:ef7b9faa71f9e8e55161fc58d4b0a1211e8c373fd239598263273302eece9a25",
-          "download_count": 2325,
+          "download_count": 2337,
           "created_at": "2026-01-29T04:00:46Z",
           "updated_at": "2026-01-29T04:00:55Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu124torch2.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
@@ -57960,7 +57960,7 @@
           "state": "uploaded",
           "size": 116961408,
           "digest": "sha256:c5a20c24d345e857bcdf5d067147b8cbf5b19f6cc47f06a37c9d60b06807a9f6",
-          "download_count": 10886,
+          "download_count": 11014,
           "created_at": "2026-01-31T12:13:20Z",
           "updated_at": "2026-01-31T12:13:26Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu126torch2.10-cp311-cp311-linux_x86_64.whl"
@@ -58104,7 +58104,7 @@
           "state": "uploaded",
           "size": 116963457,
           "digest": "sha256:52073ca819236302bcea500adec844c01cc9c4c71f3eef76992dba5f535d71ac",
-          "download_count": 18683,
+          "download_count": 18858,
           "created_at": "2026-02-02T18:14:17Z",
           "updated_at": "2026-02-02T18:14:22Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu126torch2.10-cp312-cp312-linux_x86_64.whl"
@@ -58788,7 +58788,7 @@
           "state": "uploaded",
           "size": 116720626,
           "digest": "sha256:ffb6885097c4bded587468d55afeccef5ebab78fd55f0980fdcd7c68aa41801b",
-          "download_count": 980,
+          "download_count": 981,
           "created_at": "2026-01-29T22:17:16Z",
           "updated_at": "2026-01-29T22:17:22Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu126torch2.7-cp310-cp310-linux_x86_64.whl"
@@ -58860,7 +58860,7 @@
           "state": "uploaded",
           "size": 116737294,
           "digest": "sha256:56581e2183702c6ea898ca4286d05ab92d184c0228b220c7007ca44d5fae3358",
-          "download_count": 3328,
+          "download_count": 3345,
           "created_at": "2026-01-30T09:34:00Z",
           "updated_at": "2026-01-30T09:34:06Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu126torch2.7-cp311-cp311-linux_x86_64.whl"
@@ -58932,7 +58932,7 @@
           "state": "uploaded",
           "size": 116739610,
           "digest": "sha256:ad9730a2a8ed56ff8c8cf3e8fb2bf45ab20292f2d0de7537d00f28c5883e227a",
-          "download_count": 1331,
+          "download_count": 1339,
           "created_at": "2026-01-31T19:04:57Z",
           "updated_at": "2026-01-31T19:05:05Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu126torch2.7-cp312-cp312-linux_x86_64.whl"
@@ -59004,7 +59004,7 @@
           "state": "uploaded",
           "size": 116738169,
           "digest": "sha256:b2144bb19b53dd82a1e1d85e3ec8df8116deb81f9403eec6e118e7088ceb369f",
-          "download_count": 61,
+          "download_count": 62,
           "created_at": "2026-01-28T20:15:45Z",
           "updated_at": "2026-01-28T20:15:53Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu126torch2.7-cp313-cp313-linux_x86_64.whl"
@@ -59076,7 +59076,7 @@
           "state": "uploaded",
           "size": 116737274,
           "digest": "sha256:d7473cbacaca3f5111ba39e3257e143770b262b8d94217047cbf1a75b0e0b1f6",
-          "download_count": 484,
+          "download_count": 485,
           "created_at": "2026-02-02T05:33:13Z",
           "updated_at": "2026-02-02T05:33:19Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu126torch2.8-cp310-cp310-linux_x86_64.whl"
@@ -60120,7 +60120,7 @@
           "state": "uploaded",
           "size": 253644732,
           "digest": "sha256:23220493e298433ae95349e7134b5e3b19a7b7a2ce682821844bacffd816e22c",
-          "download_count": 10257,
+          "download_count": 10261,
           "created_at": "2026-02-01T05:03:00Z",
           "updated_at": "2026-02-01T05:03:11Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.10-cp310-cp310-linux_x86_64.whl"
@@ -60264,7 +60264,7 @@
           "state": "uploaded",
           "size": 253660114,
           "digest": "sha256:7700af158271dc1076386f9cc1188bdb1acf6e12396e8b163c3b8ca77dc2edaf",
-          "download_count": 7353,
+          "download_count": 7382,
           "created_at": "2026-01-31T18:43:09Z",
           "updated_at": "2026-01-31T18:43:18Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.10-cp311-cp311-linux_x86_64.whl"
@@ -60336,7 +60336,7 @@
           "state": "uploaded",
           "size": 253531183,
           "digest": "sha256:ef6571f88fbb167db071095e86522164a9c39aa3620dd28bcc38a2e6cf58ff81",
-          "download_count": 18,
+          "download_count": 19,
           "created_at": "2026-01-28T14:57:38Z",
           "updated_at": "2026-01-28T14:57:48Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.10-cp311-cp311-manylinux_2_34_aarch64.whl"
@@ -60372,7 +60372,7 @@
           "state": "uploaded",
           "size": 253531867,
           "digest": "sha256:4c2a5af01fcececf382d9641ba0d2f1ee5504385e7c0629d74fdc90500ad6039",
-          "download_count": 4181,
+          "download_count": 4379,
           "created_at": "2026-01-28T15:09:43Z",
           "updated_at": "2026-01-28T15:09:53Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.10-cp312-cp312-linux_aarch64.whl"
@@ -60408,7 +60408,7 @@
           "state": "uploaded",
           "size": 253660767,
           "digest": "sha256:5ef676dfd01d198eed36795d924eb6af4c87674896de6bd102390afa7f522bc0",
-          "download_count": 314290,
+          "download_count": 314319,
           "created_at": "2026-01-28T19:23:25Z",
           "updated_at": "2026-01-28T19:23:40Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.10-cp312-cp312-linux_x86_64.whl"
@@ -60552,7 +60552,7 @@
           "state": "uploaded",
           "size": 253662590,
           "digest": "sha256:8df5f78a295b9324b487211e33c0c64e8e97c45d13b72a2a72261fee8e482a19",
-          "download_count": 44300,
+          "download_count": 44402,
           "created_at": "2026-01-29T11:54:09Z",
           "updated_at": "2026-01-29T11:54:26Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.10-cp313-cp313-linux_x86_64.whl"
@@ -60804,7 +60804,7 @@
           "state": "uploaded",
           "size": 253449676,
           "digest": "sha256:2893bb0421f807ce1f0f59204e0ae88b1c7f56965584f234e42884a14933ddbb",
-          "download_count": 58528,
+          "download_count": 58573,
           "created_at": "2026-02-02T06:47:43Z",
           "updated_at": "2026-02-02T06:47:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.7-cp310-cp310-linux_x86_64.whl"
@@ -60876,7 +60876,7 @@
           "state": "uploaded",
           "size": 253460008,
           "digest": "sha256:562ada63800388bfe9733e37feb09992d59a12a386430f40a2b119c0ff68c6ad",
-          "download_count": 51702,
+          "download_count": 51720,
           "created_at": "2026-01-30T12:11:19Z",
           "updated_at": "2026-01-30T12:11:34Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.7-cp311-cp311-linux_x86_64.whl"
@@ -60948,7 +60948,7 @@
           "state": "uploaded",
           "size": 253460731,
           "digest": "sha256:7778847721137d8bd233911ec9710a42cc9c44851ff202e02f90e3ca4cd4e860",
-          "download_count": 66658,
+          "download_count": 66660,
           "created_at": "2026-01-28T10:17:49Z",
           "updated_at": "2026-01-28T10:18:05Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.7-cp312-cp312-linux_x86_64.whl"
@@ -61164,7 +61164,7 @@
           "state": "uploaded",
           "size": 253476553,
           "digest": "sha256:3139fa0a11a517057336890376a00ae55ab6e87278c02a68387c24626e597bd9",
-          "download_count": 2384,
+          "download_count": 2385,
           "created_at": "2026-01-30T15:07:36Z",
           "updated_at": "2026-01-30T15:07:54Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.8-cp311-cp311-linux_x86_64.whl"
@@ -61200,7 +61200,7 @@
           "state": "uploaded",
           "size": 253477960,
           "digest": "sha256:388fa04187e7c3f2c4a124416560e75249548b5292198bec7859d1649572185a",
-          "download_count": 1314,
+          "download_count": 1373,
           "created_at": "2026-01-30T15:08:46Z",
           "updated_at": "2026-01-30T15:09:01Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.8-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -61236,7 +61236,7 @@
           "state": "uploaded",
           "size": 253477033,
           "digest": "sha256:4fecc7b16df2bc1cc9883d19cbd7c37dc26dfbcffc4ea3078a958cc5bb619841",
-          "download_count": 7354,
+          "download_count": 7359,
           "created_at": "2026-01-31T17:16:19Z",
           "updated_at": "2026-01-31T17:16:33Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.8-cp312-cp312-linux_x86_64.whl"
@@ -61272,7 +61272,7 @@
           "state": "uploaded",
           "size": 253478442,
           "digest": "sha256:ae10786fb79556b83184e7d4bb7aa4d58935a96602dee1591ce7e24fa78e60b1",
-          "download_count": 3283,
+          "download_count": 3342,
           "created_at": "2026-01-31T17:17:25Z",
           "updated_at": "2026-01-31T17:17:40Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.8-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -61416,7 +61416,7 @@
           "state": "uploaded",
           "size": 253627080,
           "digest": "sha256:31334652b32f7bf9185e540ba9fb024b5e10d0d557b598e4317ab4c7dea0bd64",
-          "download_count": 7118,
+          "download_count": 7121,
           "created_at": "2026-02-01T02:00:22Z",
           "updated_at": "2026-02-01T02:00:34Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.9-cp310-cp310-linux_x86_64.whl"
@@ -61560,7 +61560,7 @@
           "state": "uploaded",
           "size": 253642756,
           "digest": "sha256:d25a1f81b54147ec3ee0c53a6db70067479f51ae8edf9f47350802c13ff6ac13",
-          "download_count": 462009,
+          "download_count": 462013,
           "created_at": "2026-02-02T18:48:13Z",
           "updated_at": "2026-02-02T18:48:28Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.9-cp311-cp311-linux_x86_64.whl"
@@ -61632,7 +61632,7 @@
           "state": "uploaded",
           "size": 253503406,
           "digest": "sha256:6d2f147d0e1fae3ded7df024c9ab6dd2dc4e959b13a4398b9397081d54c0d214",
-          "download_count": 27,
+          "download_count": 34,
           "created_at": "2026-01-28T14:58:01Z",
           "updated_at": "2026-01-28T14:58:07Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.9-cp311-cp311-manylinux_2_34_aarch64.whl"
@@ -61704,7 +61704,7 @@
           "state": "uploaded",
           "size": 253644412,
           "digest": "sha256:cd07c8bd5354421fb25268f3dd4042508f9863d265da39e57d8b1d77f6fd4991",
-          "download_count": 131280,
+          "download_count": 131496,
           "created_at": "2026-01-30T08:57:13Z",
           "updated_at": "2026-01-30T08:57:25Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu128torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -62100,7 +62100,7 @@
           "state": "uploaded",
           "size": 242402343,
           "digest": "sha256:f9bb4decd12a6508f640d2119ae9755af5745b79a99699a7a68f279675c10812",
-          "download_count": 334,
+          "download_count": 336,
           "created_at": "2026-01-28T14:42:13Z",
           "updated_at": "2026-01-28T14:42:21Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.10-cp310-cp310-linux_aarch64.whl"
@@ -62280,7 +62280,7 @@
           "state": "uploaded",
           "size": 242448551,
           "digest": "sha256:3f2fbf8346c2bbf646282a780f7bb546da6cf1ce9d749baa417aa642696393eb",
-          "download_count": 45247,
+          "download_count": 45506,
           "created_at": "2026-01-29T13:08:31Z",
           "updated_at": "2026-01-29T13:08:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.10-cp311-cp311-linux_x86_64.whl"
@@ -62388,7 +62388,7 @@
           "state": "uploaded",
           "size": 242419563,
           "digest": "sha256:c739fe57ea886810b2b4091ba2f448d479f24b76a0179be9cf73ea2b6bf68db2",
-          "download_count": 2932,
+          "download_count": 2957,
           "created_at": "2026-01-28T14:42:39Z",
           "updated_at": "2026-01-28T14:42:45Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.10-cp312-cp312-linux_aarch64.whl"
@@ -62424,7 +62424,7 @@
           "state": "uploaded",
           "size": 242450737,
           "digest": "sha256:bf8d2ff48d71b3c395ca9651edcf5d5154d07e6d11ef48ba64db0747a8bc43ec",
-          "download_count": 75943,
+          "download_count": 76187,
           "created_at": "2026-01-28T10:54:58Z",
           "updated_at": "2026-01-28T10:55:17Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.10-cp312-cp312-linux_x86_64.whl"
@@ -62568,7 +62568,7 @@
           "state": "uploaded",
           "size": 242454370,
           "digest": "sha256:5d39154d0c44d0d8db8539a88c3cd2d0dcae4eb9f27da7f687022ffa38ffc662",
-          "download_count": 30819,
+          "download_count": 31120,
           "created_at": "2026-01-29T18:21:11Z",
           "updated_at": "2026-01-29T18:21:44Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.10-cp313-cp313-linux_x86_64.whl"
@@ -62856,7 +62856,7 @@
           "state": "uploaded",
           "size": 242442208,
           "digest": "sha256:0b7343ec1dde5271912babcde4ce563864136d55567beabc263bb1c46a29c1a5",
-          "download_count": 947,
+          "download_count": 948,
           "created_at": "2026-01-31T13:56:47Z",
           "updated_at": "2026-01-31T13:57:07Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.9-cp310-cp310-linux_x86_64.whl"
@@ -63000,7 +63000,7 @@
           "state": "uploaded",
           "size": 242454628,
           "digest": "sha256:fc0cd9ca8e6ea63911fb370dbe707bce505c91dc367bfbabc014eea1457df384",
-          "download_count": 3527,
+          "download_count": 3532,
           "created_at": "2026-01-30T10:10:49Z",
           "updated_at": "2026-01-30T10:11:01Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.9-cp311-cp311-linux_x86_64.whl"
@@ -63144,7 +63144,7 @@
           "state": "uploaded",
           "size": 242455909,
           "digest": "sha256:c84775b8f0979225822b6bc7e9c73c6e6979b0d9438307ec118dd2e430970f1a",
-          "download_count": 6746,
+          "download_count": 6749,
           "created_at": "2026-02-02T11:39:10Z",
           "updated_at": "2026-02-02T11:39:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -63180,7 +63180,7 @@
           "state": "uploaded",
           "size": 242457317,
           "digest": "sha256:49c08c02f5248430a87074cb1ef010187d62ac379447420e480e3d97935c6cea",
-          "download_count": 610,
+          "download_count": 611,
           "created_at": "2026-02-02T11:40:33Z",
           "updated_at": "2026-02-02T11:40:43Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.9-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -64730,7 +64730,7 @@
           "state": "uploaded",
           "size": 250820300,
           "digest": "sha256:ae6b7d34c79afbf84d9b63a0b48d384fae1961e04d69153d49b198a4afff9c98",
-          "download_count": 434,
+          "download_count": 435,
           "created_at": "2026-02-01T22:11:59Z",
           "updated_at": "2026-02-01T22:12:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu128torch2.10-cp311-cp311-win_amd64.whl"
@@ -64766,7 +64766,7 @@
           "state": "uploaded",
           "size": 250820364,
           "digest": "sha256:9ca9d69be86ad501e28a2123478b45b5a833a5d253cc14c69915a46e809f4d0e",
-          "download_count": 2333,
+          "download_count": 2334,
           "created_at": "2026-01-29T22:56:29Z",
           "updated_at": "2026-01-29T22:56:44Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu128torch2.10-cp312-cp312-win_amd64.whl"
@@ -64874,7 +64874,7 @@
           "state": "uploaded",
           "size": 250849522,
           "digest": "sha256:2c5a1835ff8cd1a801de1917aacb6f66461606ab1ff4ef90f5e7b4d361a38309",
-          "download_count": 2103,
+          "download_count": 2106,
           "created_at": "2026-01-29T08:30:29Z",
           "updated_at": "2026-01-29T08:30:45Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu128torch2.9-cp311-cp311-win_amd64.whl"
@@ -64910,7 +64910,7 @@
           "state": "uploaded",
           "size": 250852435,
           "digest": "sha256:a7a618dc7809aacadd43c765161faf506354f3e7b62b5eba5d3d9bdc15ab716f",
-          "download_count": 12463,
+          "download_count": 12491,
           "created_at": "2026-02-01T09:52:49Z",
           "updated_at": "2026-02-01T09:53:04Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu128torch2.9-cp313-cp313-win_amd64.whl"
@@ -64946,7 +64946,7 @@
           "state": "uploaded",
           "size": 239528553,
           "digest": "sha256:e887e2156a9c58135f15e12375dbd35b078a31a96a424525afeedbb3131b2e68",
-          "download_count": 16512,
+          "download_count": 16611,
           "created_at": "2026-01-30T13:21:16Z",
           "updated_at": "2026-01-30T13:21:32Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu130torch2.10-cp310-cp310-win_amd64.whl"
@@ -64982,7 +64982,7 @@
           "state": "uploaded",
           "size": 239527638,
           "digest": "sha256:b3fb6b6981d601b0c8d2f33ba2d4c69b8954490cbc152b9d8cdc2b6f9616f5a2",
-          "download_count": 78892,
+          "download_count": 79344,
           "created_at": "2026-02-02T09:33:34Z",
           "updated_at": "2026-02-02T09:33:47Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu130torch2.10-cp311-cp311-win_amd64.whl"
@@ -65018,7 +65018,7 @@
           "state": "uploaded",
           "size": 239528870,
           "digest": "sha256:d07add7cca7c330a70674c29114398eeb46192a372f9da5d92e3e9b908f8ad3b",
-          "download_count": 10274,
+          "download_count": 10288,
           "created_at": "2026-01-30T06:01:47Z",
           "updated_at": "2026-01-30T06:02:03Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu130torch2.10-cp312-cp312-win_amd64.whl"
@@ -65054,7 +65054,7 @@
           "state": "uploaded",
           "size": 239528928,
           "digest": "sha256:48f93be8988e1dfa9a0af0ab5c801a82cd99f134aca7a6a3d7ddd628f006bdb8",
-          "download_count": 44922,
+          "download_count": 45102,
           "created_at": "2026-02-01T02:01:52Z",
           "updated_at": "2026-02-01T02:02:05Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu130torch2.10-cp313-cp313-win_amd64.whl"
@@ -65162,7 +65162,7 @@
           "state": "uploaded",
           "size": 239575399,
           "digest": "sha256:ca7ce200a1686f336f214a8647402de2ee72f3c040d2dbaea2873d231c9d2aa9",
-          "download_count": 1407,
+          "download_count": 1408,
           "created_at": "2026-01-29T15:32:03Z",
           "updated_at": "2026-01-29T15:32:21Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu130torch2.9-cp313-cp313-win_amd64.whl"
@@ -65198,7 +65198,7 @@
           "state": "uploaded",
           "size": 239299615,
           "digest": "sha256:2135eb2b9e071a23d1c1b3bf2dc1cc2e39570c0b5e5dd178dc8b89a1bcf71a01",
-          "download_count": 214,
+          "download_count": 215,
           "created_at": "2026-01-27T23:52:56Z",
           "updated_at": "2026-01-27T23:53:12Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.13/flash_attn-2.8.3%2Bcu130torch2.9-cp314-cp314-win_amd64.whl"
@@ -66513,7 +66513,7 @@
           "state": "uploaded",
           "size": 371219607,
           "digest": "sha256:1944f05ec136f6ab274878ae6d49a30cb8413c991e5d340f04bcf4a3886b6425",
-          "download_count": 2690,
+          "download_count": 2708,
           "created_at": "2026-01-21T19:20:48Z",
           "updated_at": "2026-01-21T19:21:11Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.12/flash_attn-2.7.4%2Bcu130torch2.10-cp312-cp312-linux_x86_64.whl"
@@ -67305,7 +67305,7 @@
           "state": "uploaded",
           "size": 253638929,
           "digest": "sha256:b3ce12e131b439cb6bcadee7e1281e919bab1f8a45b5278a3d9e1474c4c2dd56",
-          "download_count": 4284,
+          "download_count": 4291,
           "created_at": "2026-01-22T07:20:08Z",
           "updated_at": "2026-01-22T07:20:23Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.12/flash_attn-2.8.3%2Bcu128torch2.10-cp310-cp310-linux_x86_64.whl"
@@ -67449,7 +67449,7 @@
           "state": "uploaded",
           "size": 253658726,
           "digest": "sha256:fa848ca9b2039a70810547e9fd9a007cf5d14f0c6e09acad51afa0b5c3b50196",
-          "download_count": 2255839,
+          "download_count": 2268864,
           "created_at": "2026-01-22T05:49:26Z",
           "updated_at": "2026-01-22T05:49:42Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.12/flash_attn-2.8.3%2Bcu128torch2.10-cp311-cp311-linux_x86_64.whl"
@@ -67593,7 +67593,7 @@
           "state": "uploaded",
           "size": 253677687,
           "digest": "sha256:a1bdfaa0afa5e087a88132af823cf10aef3350234023441d72e905b21718d992",
-          "download_count": 6600,
+          "download_count": 6612,
           "created_at": "2026-01-22T09:40:39Z",
           "updated_at": "2026-01-22T09:40:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.12/flash_attn-2.8.3%2Bcu128torch2.10-cp312-cp312-linux_x86_64.whl"
@@ -67737,7 +67737,7 @@
           "state": "uploaded",
           "size": 253677552,
           "digest": "sha256:b76ada9953abe8f1dc032272791ab5177c1fc673f5423319246f43ad37ce2b22",
-          "download_count": 7328,
+          "download_count": 7331,
           "created_at": "2026-01-21T18:31:51Z",
           "updated_at": "2026-01-21T18:32:05Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.12/flash_attn-2.8.3%2Bcu128torch2.10-cp313-cp313-linux_x86_64.whl"
@@ -67989,7 +67989,7 @@
           "state": "uploaded",
           "size": 242402466,
           "digest": "sha256:0bc7db667bc1235fde9c69ceb5d3a7964c194c0a1652caa5c85307531f77b23c",
-          "download_count": 1743,
+          "download_count": 1750,
           "created_at": "2026-01-21T23:15:30Z",
           "updated_at": "2026-01-21T23:15:38Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.12/flash_attn-2.8.3%2Bcu130torch2.10-cp310-cp310-linux_aarch64.whl"
@@ -68061,7 +68061,7 @@
           "state": "uploaded",
           "size": 242504153,
           "digest": "sha256:8bf7ecc8c88634be55838214e3079b93c67db15923e9fb5027ba0d55499a4fed",
-          "download_count": 311,
+          "download_count": 325,
           "created_at": "2026-01-22T05:14:06Z",
           "updated_at": "2026-01-22T05:14:19Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.12/flash_attn-2.8.3%2Bcu130torch2.10-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -68205,7 +68205,7 @@
           "state": "uploaded",
           "size": 242522761,
           "digest": "sha256:4dbb7c97e407c4b255fdece35da0a6a1281d0f915a08067f3742cfe029bfb806",
-          "download_count": 453,
+          "download_count": 460,
           "created_at": "2026-01-22T06:57:30Z",
           "updated_at": "2026-01-22T06:57:45Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.12/flash_attn-2.8.3%2Bcu130torch2.10-cp311-cp311-linux_x86_64.whl"
@@ -68421,7 +68421,7 @@
           "state": "uploaded",
           "size": 239529434,
           "digest": "sha256:3f4ebf62c9831b9e4d02a218f98280bfa25b41d731ef8b97057d349a7563d4e2",
-          "download_count": 1736,
+          "download_count": 1739,
           "created_at": "2026-01-21T23:38:54Z",
           "updated_at": "2026-01-21T23:39:03Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.12/flash_attn-2.8.3%2Bcu130torch2.10-cp312-cp312-win_amd64.whl"
@@ -70132,7 +70132,7 @@
           "state": "uploaded",
           "size": 414479993,
           "digest": "sha256:0cc06d9966420c570676b915f807c2ab32e2d4c67032d7168a8a30ae8fa8c790",
-          "download_count": 23,
+          "download_count": 26,
           "created_at": "2026-01-17T22:54:22Z",
           "updated_at": "2026-01-17T22:54:49Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.7.4%2Bcu129torch2.9-cp310-cp310-linux_x86_64.whl"
@@ -70312,7 +70312,7 @@
           "state": "uploaded",
           "size": 414517786,
           "digest": "sha256:0a8f6219e61f8ff923cfd2cdad105d95a66106a6c9e754486d778c3a25e7707f",
-          "download_count": 160940,
+          "download_count": 160967,
           "created_at": "2026-01-18T04:25:32Z",
           "updated_at": "2026-01-18T04:25:55Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.7.4%2Bcu129torch2.9-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -70996,7 +70996,7 @@
           "state": "uploaded",
           "size": 250852054,
           "digest": "sha256:f0fa3b6565c60325ee6afc145a67d11eaac4d5b51502ca9b5455c5f29f4229a7",
-          "download_count": 174,
+          "download_count": 175,
           "created_at": "2026-01-18T21:40:07Z",
           "updated_at": "2026-01-18T21:40:23Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.8.3%2Bcu128torch2.6-cp313-cp313-win_amd64.whl"
@@ -71068,7 +71068,7 @@
           "state": "uploaded",
           "size": 250851910,
           "digest": "sha256:d0d8eaf2a11aac1d971b74ad5d1a9fbb852b4943895b0f8792e653bddb141638",
-          "download_count": 9321,
+          "download_count": 9336,
           "created_at": "2026-01-22T08:39:01Z",
           "updated_at": "2026-01-22T08:39:19Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.8.3%2Bcu128torch2.7-cp312-cp312-win_amd64.whl"
@@ -71104,7 +71104,7 @@
           "state": "uploaded",
           "size": 250852178,
           "digest": "sha256:2d1c4dd2df33792f7aec7f6611a2a5eb8ec2b3b0da63d2de618ea82b7d1a4be1",
-          "download_count": 1251,
+          "download_count": 1256,
           "created_at": "2026-01-18T14:16:51Z",
           "updated_at": "2026-01-18T14:17:08Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.8.3%2Bcu128torch2.8-cp312-cp312-win_amd64.whl"
@@ -71176,7 +71176,7 @@
           "state": "uploaded",
           "size": 250849387,
           "digest": "sha256:bd1f191da7e1ed628d3b8355790cc531be04b8fa6b7c97f4a04f13d98c5b8fd1",
-          "download_count": 78,
+          "download_count": 84,
           "created_at": "2026-01-20T22:01:42Z",
           "updated_at": "2026-01-20T22:01:58Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.8.3%2Bcu128torch2.9-cp310-cp310-win_amd64.whl"
@@ -71212,7 +71212,7 @@
           "state": "uploaded",
           "size": 250849113,
           "digest": "sha256:1dbc8da6f29cb12e0d592d3febf1095935e9b27e8d27d58ceec5d3a516d45a65",
-          "download_count": 108,
+          "download_count": 109,
           "created_at": "2026-01-17T23:34:16Z",
           "updated_at": "2026-01-17T23:34:43Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.8.3%2Bcu128torch2.9-cp311-cp311-win_amd64.whl"
@@ -71608,7 +71608,7 @@
           "state": "uploaded",
           "size": 256048186,
           "digest": "sha256:9f9b86c3e94bd3c559453c94510f5f1198b81c19f35838e767e2392a6558dcea",
-          "download_count": 426253,
+          "download_count": 427076,
           "created_at": "2026-01-18T13:52:37Z",
           "updated_at": "2026-01-18T13:52:55Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.8.3%2Bcu129torch2.9-cp311-cp311-linux_x86_64.whl"
@@ -71644,7 +71644,7 @@
           "state": "uploaded",
           "size": 256049595,
           "digest": "sha256:e6d1a1357e68fde5f382b9ebb44073e6f5d359b686f1b4caa0662a6fdaa59da9",
-          "download_count": 35,
+          "download_count": 37,
           "created_at": "2026-01-18T13:53:48Z",
           "updated_at": "2026-01-18T13:54:07Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.8.3%2Bcu129torch2.9-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -71680,7 +71680,7 @@
           "state": "uploaded",
           "size": 256077469,
           "digest": "sha256:b1391ce6509dae1ef1474c094cb6b6d18e7e0c407d52dd208c839e1f337894e8",
-          "download_count": 15297,
+          "download_count": 15315,
           "created_at": "2026-01-18T05:57:50Z",
           "updated_at": "2026-01-18T05:58:02Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.8.3%2Bcu129torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -72311,7 +72311,7 @@
           "state": "uploaded",
           "size": 250850235,
           "digest": "sha256:5fc6c360665d189266ad865f53538cc9ee7144997ae3a91e817beacc526fba12",
-          "download_count": 217,
+          "download_count": 218,
           "created_at": "2026-01-09T23:31:05Z",
           "updated_at": "2026-01-09T23:31:21Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.7/flash_attn-2.8.3%2Bcu128torch2.5-cp311-cp311-win_amd64.whl"
@@ -72347,7 +72347,7 @@
           "state": "uploaded",
           "size": 250849832,
           "digest": "sha256:c299f34f0c96b72d03e10b5cef1536e97f69ce8d4e016d94c5b8e58f70638c31",
-          "download_count": 613,
+          "download_count": 616,
           "created_at": "2026-01-09T01:34:26Z",
           "updated_at": "2026-01-09T01:34:40Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.7/flash_attn-2.8.3%2Bcu128torch2.7-cp310-cp310-win_amd64.whl"
@@ -72419,7 +72419,7 @@
           "state": "uploaded",
           "size": 250850189,
           "digest": "sha256:08a7dc1983ec35cf321070024ea1d13d840895d05450b6af73aa5f61cec7c74d",
-          "download_count": 393,
+          "download_count": 394,
           "created_at": "2026-01-09T08:53:21Z",
           "updated_at": "2026-01-09T08:53:37Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.7/flash_attn-2.8.3%2Bcu128torch2.8-cp310-cp310-win_amd64.whl"
@@ -76981,7 +76981,7 @@
           "state": "uploaded",
           "size": 253495391,
           "digest": "sha256:9bf3944c926ce24a4e459af72cd4f3f7fa878386adf526adf12dc1f8c8652d46",
-          "download_count": 283901,
+          "download_count": 283920,
           "created_at": "2025-12-24T00:25:45Z",
           "updated_at": "2025-12-24T00:26:02Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.8.3%2Bcu128torch2.8-cp312-cp312-linux_x86_64.whl"
@@ -78152,7 +78152,7 @@
           "state": "uploaded",
           "size": 405895979,
           "digest": "sha256:93f81d2ce0fd73da7bdbea7ac18c35d2a66b16349e44a5d44587cbdc7dc0fb17",
-          "download_count": 25,
+          "download_count": 26,
           "created_at": "2025-12-17T16:00:44Z",
           "updated_at": "2025-12-17T16:01:06Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.0/flash_attn-2.7.4%2Bcu128torch2.9-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -78548,7 +78548,7 @@
           "state": "uploaded",
           "size": 253622226,
           "digest": "sha256:db93ba0cf0d3b4bab1fd5c791c43b6958e40bc81c4c673f6ba55a6fbb1c0f7a5",
-          "download_count": 15493,
+          "download_count": 15681,
           "created_at": "2025-12-17T13:07:32Z",
           "updated_at": "2025-12-17T13:07:54Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.0/flash_attn-2.8.3%2Bcu128torch2.9-cp310-cp310-linux_x86_64.whl"
@@ -78620,7 +78620,7 @@
           "state": "uploaded",
           "size": 253636500,
           "digest": "sha256:86a64540074162fc36576013b2ab021dbd1a214c8322fdec7af54226cf582c86",
-          "download_count": 9782,
+          "download_count": 9799,
           "created_at": "2025-12-17T11:37:17Z",
           "updated_at": "2025-12-17T11:37:31Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.0/flash_attn-2.8.3%2Bcu128torch2.9-cp311-cp311-linux_x86_64.whl"
@@ -78692,7 +78692,7 @@
           "state": "uploaded",
           "size": 253660510,
           "digest": "sha256:7c615e38a3595db8ab99d7b7cbbca551595a767de70dadef142dc3b2c0cb22a5",
-          "download_count": 2472,
+          "download_count": 2475,
           "created_at": "2025-12-17T10:00:23Z",
           "updated_at": "2025-12-17T10:00:43Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.0/flash_attn-2.8.3%2Bcu128torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -78728,7 +78728,7 @@
           "state": "uploaded",
           "size": 253661917,
           "digest": "sha256:09239e89cd8404b4998e48da38a90e9c7b5df66bfe01ef0d9f56cf06bd832c0d",
-          "download_count": 167,
+          "download_count": 168,
           "created_at": "2025-12-17T10:01:57Z",
           "updated_at": "2025-12-17T10:02:13Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.0/flash_attn-2.8.3%2Bcu128torch2.9-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl"
@@ -78963,7 +78963,7 @@
           "state": "uploaded",
           "size": 179076187,
           "digest": "sha256:32750badc7e034e31fd329312bdf2ebbceb77457966524387fea392f47a25419",
-          "download_count": 42,
+          "download_count": 43,
           "created_at": "2025-12-13T09:09:52Z",
           "updated_at": "2025-12-13T09:10:01Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.6.9/flash_attn-2.6.3%2Bcu130torch2.9-cp314-cp314-linux_x86_64.whl"
@@ -79486,7 +79486,7 @@
           "state": "uploaded",
           "size": 253780861,
           "digest": "sha256:95c7c64416c1be3f3f6d17468e49c343a716d1df681f30fb10148a1441339401",
-          "download_count": 105248,
+          "download_count": 105279,
           "created_at": "2025-12-11T04:28:28Z",
           "updated_at": "2025-12-11T04:28:40Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.6.8/flash_attn-2.8.3%2Bcu128torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -79630,7 +79630,7 @@
           "state": "uploaded",
           "size": 242644614,
           "digest": "sha256:f1fcef09fbf653207739facd8372bf62942b2d2932a2b82fe33af42e475c18c0",
-          "download_count": 4597,
+          "download_count": 4623,
           "created_at": "2025-12-10T22:54:38Z",
           "updated_at": "2025-12-10T22:54:52Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.6.8/flash_attn-2.8.3%2Bcu130torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -81643,7 +81643,7 @@
           "state": "uploaded",
           "size": 182448420,
           "digest": "sha256:f5bafc92301cf1f367d57b16cd536e60e6af002f53524b07625d5e17a51e2886",
-          "download_count": 266,
+          "download_count": 267,
           "created_at": "2025-11-27T09:50:36Z",
           "updated_at": "2025-11-27T09:50:41Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.6.3%2Bcu124torch2.5-cp311-cp311-linux_x86_64.whl"
@@ -84559,7 +84559,7 @@
           "state": "uploaded",
           "size": 115309169,
           "digest": "sha256:1143e9bf3bdb1c43aa8d788d1948f9fe37ec0be3f729c1b01d391e8638c5ad4a",
-          "download_count": 54922,
+          "download_count": 54924,
           "created_at": "2025-11-27T17:30:06Z",
           "updated_at": "2025-11-27T17:30:09Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.8.3%2Bcu124torch2.5-cp312-cp312-linux_x86_64.whl"
@@ -85819,7 +85819,7 @@
           "state": "uploaded",
           "size": 253618801,
           "digest": "sha256:1ccd70f5449b79b59574bc4f55ceeefa0f4350c64d5b0da4f06341dcfe5602da",
-          "download_count": 1722,
+          "download_count": 1736,
           "created_at": "2025-11-27T11:26:07Z",
           "updated_at": "2025-11-27T11:26:13Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.8.3%2Bcu128torch2.7-cp311-cp311-linux_x86_64.whl"
@@ -85855,7 +85855,7 @@
           "state": "uploaded",
           "size": 253619058,
           "digest": "sha256:2270c478cd125303a6b8e8cbaf7c2b4ae9d778b9850ed59d858547db70f3be93",
-          "download_count": 30371,
+          "download_count": 30488,
           "created_at": "2025-11-27T20:11:34Z",
           "updated_at": "2025-11-27T20:11:39Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.8.3%2Bcu128torch2.7-cp312-cp312-linux_x86_64.whl"
@@ -86071,7 +86071,7 @@
           "state": "uploaded",
           "size": 253780878,
           "digest": "sha256:e18b0ae8def86420430d99fd7026da35614f437ff3ae06e249f98e4073334206",
-          "download_count": 39151,
+          "download_count": 39153,
           "created_at": "2025-11-27T08:12:24Z",
           "updated_at": "2025-11-27T08:12:31Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.8.3%2Bcu128torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -86179,7 +86179,7 @@
           "state": "uploaded",
           "size": 242646336,
           "digest": "sha256:0edd0e5355f04d73d2d9eb0db1a1aec4013548dd163c3ed68c1e310f19b9555f",
-          "download_count": 11611,
+          "download_count": 11614,
           "created_at": "2025-11-27T22:15:34Z",
           "updated_at": "2025-11-27T22:15:44Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.8.3%2Bcu130torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -86385,7 +86385,7 @@
           "state": "uploaded",
           "size": 126199093,
           "digest": "sha256:612ebdd465c139b4438340094fe37e287e7a0fc989cba93c2fc0efe6cd200a92",
-          "download_count": 981,
+          "download_count": 982,
           "created_at": "2025-11-05T10:45:01Z",
           "updated_at": "2025-11-05T10:45:05Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.22/flash_attn-2.8.1%2Bcu128torch2.9-cp311-cp311-linux_x86_64.whl"
@@ -87071,7 +87071,7 @@
           "state": "uploaded",
           "size": 184080391,
           "digest": "sha256:e14636db51e9bb522a1e5e93d6f3f82b9923ceab5b1ea43e4abbc00da22e3fd2",
-          "download_count": 268,
+          "download_count": 269,
           "created_at": "2025-11-04T02:55:55Z",
           "updated_at": "2025-11-04T02:56:00Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.7.4.post1%2Bcu124torch2.6-cp311-cp311-win_amd64.whl"
@@ -87143,7 +87143,7 @@
           "state": "uploaded",
           "size": 184079469,
           "digest": "sha256:3063d4ba5287b19b2924548fe44f823a22ba9aa6fa65ae6970333e38457b2072",
-          "download_count": 176,
+          "download_count": 177,
           "created_at": "2025-11-03T12:47:08Z",
           "updated_at": "2025-11-03T12:47:14Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.7.4.post1%2Bcu124torch2.7-cp310-cp310-win_amd64.whl"
@@ -87179,7 +87179,7 @@
           "state": "uploaded",
           "size": 184080584,
           "digest": "sha256:2c31938c826adb930a4a2f6eab080426b45567673b1d5aa25f17124bb1462c7e",
-          "download_count": 161,
+          "download_count": 162,
           "created_at": "2025-11-03T20:45:42Z",
           "updated_at": "2025-11-03T20:45:49Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.7.4.post1%2Bcu124torch2.7-cp311-cp311-win_amd64.whl"
@@ -87323,7 +87323,7 @@
           "state": "uploaded",
           "size": 184080292,
           "digest": "sha256:7db7ab17f15d5ab11a92c100ab173f1a6033bb03b0e92de97d530f0f0702a15a",
-          "download_count": 164,
+          "download_count": 165,
           "created_at": "2025-11-03T12:50:31Z",
           "updated_at": "2025-11-03T12:50:37Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.7.4.post1%2Bcu124torch2.8-cp313-cp313-win_amd64.whl"
@@ -87431,7 +87431,7 @@
           "state": "uploaded",
           "size": 184093738,
           "digest": "sha256:7032ddf890cc511795be84c862839730b9528a5d3ea9d4597dc2fc5d45d1f518",
-          "download_count": 169,
+          "download_count": 170,
           "created_at": "2025-11-04T01:44:06Z",
           "updated_at": "2025-11-04T01:44:13Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.7.4.post1%2Bcu124torch2.9-cp313-cp313-win_amd64.whl"
@@ -87539,7 +87539,7 @@
           "state": "uploaded",
           "size": 187221196,
           "digest": "sha256:f12c346d8a2fbab45ff13211a2d6a8c3e0793aba637e9ecc43fc63edb3021b94",
-          "download_count": 205,
+          "download_count": 206,
           "created_at": "2025-11-03T18:45:50Z",
           "updated_at": "2025-11-03T18:45:58Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.7.4.post1%2Bcu126torch2.6-cp310-cp310-win_amd64.whl"
@@ -87971,7 +87971,7 @@
           "state": "uploaded",
           "size": 187237042,
           "digest": "sha256:b97a86e84e59af4afbe44763e2dc48fdc4e0f111c935c5b933dcd75f926bc92f",
-          "download_count": 231,
+          "download_count": 232,
           "created_at": "2025-11-03T12:54:24Z",
           "updated_at": "2025-11-03T12:54:29Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.7.4.post1%2Bcu126torch2.9-cp312-cp312-win_amd64.whl"
@@ -88079,7 +88079,7 @@
           "state": "uploaded",
           "size": 112580213,
           "digest": "sha256:633de2b34229bc885b87b7fa21f527ea970395d34bc3339e41b8e6d39bd0870a",
-          "download_count": 353,
+          "download_count": 354,
           "created_at": "2025-11-03T11:00:12Z",
           "updated_at": "2025-11-03T11:00:15Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu124torch2.5-cp311-cp311-win_amd64.whl"
@@ -88187,7 +88187,7 @@
           "state": "uploaded",
           "size": 112580293,
           "digest": "sha256:7f16602b077a0e8061aab3b249a8c52be4d604a05a9e1727c7dec9adafad32f3",
-          "download_count": 353,
+          "download_count": 354,
           "created_at": "2025-11-03T11:04:09Z",
           "updated_at": "2025-11-03T11:04:12Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu124torch2.6-cp311-cp311-win_amd64.whl"
@@ -88223,7 +88223,7 @@
           "state": "uploaded",
           "size": 112580470,
           "digest": "sha256:7a84c313509b5d45270a1bfd68be4497a0ce98c0f1e96a873d923d46f7d5fdc9",
-          "download_count": 1979,
+          "download_count": 1980,
           "created_at": "2025-11-03T10:56:32Z",
           "updated_at": "2025-11-03T10:56:36Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu124torch2.6-cp312-cp312-win_amd64.whl"
@@ -88547,7 +88547,7 @@
           "state": "uploaded",
           "size": 112581359,
           "digest": "sha256:f5f3e25f3df9b56ac96d43bf8b374d519f59c83d08e1e56af2f6705861fab903",
-          "download_count": 161,
+          "download_count": 162,
           "created_at": "2025-11-03T15:22:16Z",
           "updated_at": "2025-11-03T15:22:20Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu124torch2.8-cp313-cp313-win_amd64.whl"
@@ -88583,7 +88583,7 @@
           "state": "uploaded",
           "size": 112589470,
           "digest": "sha256:9c9cec191924fe171edcd698fbd2c916e60755661f9fd041c0d19b20cff42aea",
-          "download_count": 179,
+          "download_count": 180,
           "created_at": "2025-11-04T03:20:02Z",
           "updated_at": "2025-11-04T03:20:06Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu124torch2.9-cp310-cp310-win_amd64.whl"
@@ -88835,7 +88835,7 @@
           "state": "uploaded",
           "size": 114109287,
           "digest": "sha256:d8f605bd7907fb00a099fc93acd7f451cb2439a65a59ec1fc89b394ddac7fa65",
-          "download_count": 208,
+          "download_count": 209,
           "created_at": "2025-11-03T23:09:56Z",
           "updated_at": "2025-11-03T23:09:58Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu126torch2.6-cp310-cp310-win_amd64.whl"
@@ -88871,7 +88871,7 @@
           "state": "uploaded",
           "size": 114110103,
           "digest": "sha256:fca3a677d9f17f052c45338d802cae8c7c9002f0ab2b7b4f4f4db145b60c3dd6",
-          "download_count": 192,
+          "download_count": 193,
           "created_at": "2025-11-03T11:01:04Z",
           "updated_at": "2025-11-03T11:01:07Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu126torch2.6-cp311-cp311-win_amd64.whl"
@@ -88979,7 +88979,7 @@
           "state": "uploaded",
           "size": 114108968,
           "digest": "sha256:61d5368e089c62d9237095520d9d6979e327966d974d59545d9cff3b364ba3fa",
-          "download_count": 584,
+          "download_count": 586,
           "created_at": "2025-11-03T11:19:29Z",
           "updated_at": "2025-11-03T11:19:46Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu126torch2.7-cp310-cp310-win_amd64.whl"
@@ -89051,7 +89051,7 @@
           "state": "uploaded",
           "size": 114110402,
           "digest": "sha256:87313aa00799e96c87a663fd6a968f1f557255037927a191985de81f162db130",
-          "download_count": 1439,
+          "download_count": 1442,
           "created_at": "2025-11-03T23:10:06Z",
           "updated_at": "2025-11-03T23:10:09Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu126torch2.7-cp312-cp312-win_amd64.whl"
@@ -89267,7 +89267,7 @@
           "state": "uploaded",
           "size": 114119807,
           "digest": "sha256:727904ce531f8011baa73c5d4e03ed00dc12d85f7c02447ad4b1dc13c4e1c1d3",
-          "download_count": 269,
+          "download_count": 270,
           "created_at": "2025-11-03T23:00:01Z",
           "updated_at": "2025-11-03T23:00:06Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu126torch2.9-cp310-cp310-win_amd64.whl"
@@ -89375,7 +89375,7 @@
           "state": "uploaded",
           "size": 114122560,
           "digest": "sha256:5376144e46e1e5e4b0df61315b5f18a85bf0712a187118aee9227c267ee39078",
-          "download_count": 3988,
+          "download_count": 3989,
           "created_at": "2025-11-03T23:02:54Z",
           "updated_at": "2025-11-03T23:02:57Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3%2Bcu126torch2.9-cp313-cp313-win_amd64.whl"
@@ -90589,7 +90589,7 @@
           "state": "uploaded",
           "size": 253780796,
           "digest": "sha256:3ef3f7e020607f8a056969286139921f644b7fd48ec6d4c378a37867222d0623",
-          "download_count": 154896,
+          "download_count": 154897,
           "created_at": "2025-10-16T09:00:33Z",
           "updated_at": "2025-10-16T09:00:40Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.17/flash_attn-2.8.3%2Bcu128torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -90625,7 +90625,7 @@
           "state": "uploaded",
           "size": 253780223,
           "digest": "sha256:e46bf13358177a73228188ce53c493a173c74f72de443d011bfbc8af3081e02d",
-          "download_count": 3361,
+          "download_count": 3362,
           "created_at": "2025-10-16T08:51:54Z",
           "updated_at": "2025-10-16T08:52:00Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.17/flash_attn-2.8.3%2Bcu128torch2.9-cp313-cp313-linux_x86_64.whl"
@@ -91887,7 +91887,7 @@
           "state": "uploaded",
           "size": 253780798,
           "digest": "sha256:4c03d5053e63af513695f2729b724472a7655334ccb9aac0b0bccd3d5bbc0979",
-          "download_count": 6476,
+          "download_count": 6477,
           "created_at": "2025-09-20T06:56:22Z",
           "updated_at": "2025-09-20T06:56:30Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.15/flash_attn-2.8.3%2Bcu128torch2.9-cp312-cp312-linux_x86_64.whl"
@@ -92194,7 +92194,7 @@
           "state": "uploaded",
           "size": 115318141,
           "digest": "sha256:c59afb78e420ffe1759cabf59a5236978cbe854b98bf430cbe3b37f1461db7e5",
-          "download_count": 1157,
+          "download_count": 1158,
           "created_at": "2025-09-02T16:52:08Z",
           "updated_at": "2025-09-02T16:52:11Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.12/flash_attn-2.8.3%2Bcu124torch2.6-cp313-cp313-linux_x86_64.whl"
@@ -92266,7 +92266,7 @@
           "state": "uploaded",
           "size": 115364548,
           "digest": "sha256:2556c67279cce1e25c310662357fbd3b72e3a67da0e2707230497f993d918c01",
-          "download_count": 272,
+          "download_count": 274,
           "created_at": "2025-09-02T17:10:01Z",
           "updated_at": "2025-09-02T17:10:04Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.12/flash_attn-2.8.3%2Bcu124torch2.8-cp313-cp313-linux_x86_64.whl"
@@ -92741,7 +92741,7 @@
           "state": "uploaded",
           "size": 115294575,
           "digest": "sha256:8a075770c39f861bd0f4d3837d726951bb33a6d958325bb669f11087279e539f",
-          "download_count": 18301,
+          "download_count": 18396,
           "created_at": "2025-08-23T00:35:01Z",
           "updated_at": "2025-08-23T00:35:05Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.11/flash_attn-2.8.3%2Bcu124torch2.6-cp310-cp310-linux_x86_64.whl"
@@ -93713,7 +93713,7 @@
           "state": "uploaded",
           "size": 253594542,
           "digest": "sha256:6eb77a0b30963f1164df35dffdb347d299b0096220c6703cdc57a2e49208ba2c",
-          "download_count": 2616,
+          "download_count": 2617,
           "created_at": "2025-08-23T02:24:43Z",
           "updated_at": "2025-08-23T02:24:49Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.11/flash_attn-2.8.3%2Bcu128torch2.7-cp310-cp310-linux_x86_64.whl"
@@ -93785,7 +93785,7 @@
           "state": "uploaded",
           "size": 253618981,
           "digest": "sha256:25f857c1f9aeedf3b4b8b36058261dac70c29f5a09fa650216f74e3cc3b5fc6e",
-          "download_count": 29877,
+          "download_count": 29878,
           "created_at": "2025-08-23T02:32:36Z",
           "updated_at": "2025-08-23T02:32:45Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.11/flash_attn-2.8.3%2Bcu128torch2.7-cp312-cp312-linux_x86_64.whl"
@@ -93821,7 +93821,7 @@
           "state": "uploaded",
           "size": 253615412,
           "digest": "sha256:a1a682a939c9dfee3b50dc4b8146301e053f86abec3d9ef22857647c0283e6a3",
-          "download_count": 24911,
+          "download_count": 24917,
           "created_at": "2025-08-23T02:19:15Z",
           "updated_at": "2025-08-23T02:19:21Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.11/flash_attn-2.8.3%2Bcu128torch2.8-cp310-cp310-linux_x86_64.whl"
@@ -94236,7 +94236,7 @@
           "state": "uploaded",
           "size": 403033337,
           "digest": "sha256:2a67469accc5836bea45db36eaf150ac6e04ebfcc3adb3ed4666a8881ca1d0e1",
-          "download_count": 796,
+          "download_count": 799,
           "created_at": "2025-08-15T11:11:14Z",
           "updated_at": "2025-08-15T11:11:28Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.10/flash_attn-2.7.4%2Bcu128torch2.7-cp311-cp311-win_amd64.whl"
@@ -94308,7 +94308,7 @@
           "state": "uploaded",
           "size": 403033455,
           "digest": "sha256:6e2971e05ffa7bc4063b51c19a6574d355c4ea7cde682792d89fd6ea5392df49",
-          "download_count": 747,
+          "download_count": 748,
           "created_at": "2025-08-15T11:12:33Z",
           "updated_at": "2025-08-15T11:12:48Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.10/flash_attn-2.7.4%2Bcu128torch2.8-cp310-cp310-win_amd64.whl"
@@ -94380,7 +94380,7 @@
           "state": "uploaded",
           "size": 403035394,
           "digest": "sha256:eb02e02e1ec75b63998d6757daf9cab4d2f3e8de076a378469ed9ef6a9552324",
-          "download_count": 3970,
+          "download_count": 3971,
           "created_at": "2025-08-15T11:13:14Z",
           "updated_at": "2025-08-15T11:13:27Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.10/flash_attn-2.7.4%2Bcu128torch2.8-cp312-cp312-win_amd64.whl"
@@ -94416,7 +94416,7 @@
           "state": "uploaded",
           "size": 250763686,
           "digest": "sha256:945ae2b3f140683406f07c8064d474b394063453031602adc5f5773f1d2d10f5",
-          "download_count": 26058,
+          "download_count": 26104,
           "created_at": "2025-08-15T10:25:59Z",
           "updated_at": "2025-08-15T10:26:07Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.10/flash_attn-2.8.2%2Bcu128torch2.7-cp310-cp310-win_amd64.whl"
@@ -94560,7 +94560,7 @@
           "state": "uploaded",
           "size": 250764791,
           "digest": "sha256:fe9b1b901ea3b60c10dac362a86d490d6385bdce0714b1be7311df7708c5e16f",
-          "download_count": 3082,
+          "download_count": 3104,
           "created_at": "2025-08-15T10:31:14Z",
           "updated_at": "2025-08-15T10:31:24Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.10/flash_attn-2.8.2%2Bcu128torch2.8-cp311-cp311-win_amd64.whl"
@@ -94596,7 +94596,7 @@
           "state": "uploaded",
           "size": 250765785,
           "digest": "sha256:b9c3b369a118c9b93615491ffb6c4538de3a967fa96566346c5e70ae27e5e9bc",
-          "download_count": 3408,
+          "download_count": 3409,
           "created_at": "2025-08-15T10:27:08Z",
           "updated_at": "2025-08-15T10:27:16Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.10/flash_attn-2.8.2%2Bcu128torch2.8-cp312-cp312-win_amd64.whl"
@@ -94687,7 +94687,7 @@
           "state": "uploaded",
           "size": 403033107,
           "digest": "sha256:02e0556e5888bd3c6d06b44246ab655e69aba3f74ab29f96a1ffa4cc48e034cb",
-          "download_count": 424,
+          "download_count": 425,
           "created_at": "2025-08-14T22:58:41Z",
           "updated_at": "2025-08-14T22:59:06Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.9/flash_attn-2.7.4%2Bcu128torch2.7-cp311-cp311-win_amd64.whl"
@@ -97233,7 +97233,7 @@
           "state": "uploaded",
           "size": 186979718,
           "digest": "sha256:2aad929665a2ef7eb16a7bf0eb05c5879fc91e74166a781d0bfab728e3144733",
-          "download_count": 41,
+          "download_count": 43,
           "created_at": "2025-08-07T09:16:16Z",
           "updated_at": "2025-08-07T09:16:23Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.3.14/flash_attn-2.7.4%2Bcu124torch2.7-cp311-cp311-linux_x86_64.whl"
@@ -98025,7 +98025,7 @@
           "state": "uploaded",
           "size": 253510735,
           "digest": "sha256:ffcc1f4aeea8ebfe678a7f4fee5d04795b7bebd7367920b84be25bde5497b9c7",
-          "download_count": 291,
+          "download_count": 292,
           "created_at": "2025-08-07T05:48:56Z",
           "updated_at": "2025-08-07T05:49:04Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.3.14/flash_attn-2.8.2%2Bcu128torch2.7-cp310-cp310-linux_x86_64.whl"
@@ -98169,7 +98169,7 @@
           "state": "uploaded",
           "size": 253547497,
           "digest": "sha256:af8f8a920320108e670603f340b916c85975a9f704fcfc46574d97987ef81dcb",
-          "download_count": 5476822,
+          "download_count": 5486575,
           "created_at": "2025-08-07T11:48:27Z",
           "updated_at": "2025-08-07T11:48:35Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.3.14/flash_attn-2.8.2%2Bcu128torch2.8-cp311-cp311-linux_x86_64.whl"
@@ -98205,7 +98205,7 @@
           "state": "uploaded",
           "size": 253545701,
           "digest": "sha256:c5253b90c072ce70c4977bb02a03b00fe468c24af5c3350c97d509fda7059cd0",
-          "download_count": 4780,
+          "download_count": 4783,
           "created_at": "2025-08-07T11:46:55Z",
           "updated_at": "2025-08-07T11:47:00Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.3.14/flash_attn-2.8.2%2Bcu128torch2.8-cp312-cp312-linux_x86_64.whl"
@@ -108530,7 +108530,7 @@
           "state": "uploaded",
           "size": 185066147,
           "digest": null,
-          "download_count": 78,
+          "download_count": 79,
           "created_at": "2025-05-01T20:52:26Z",
           "updated_at": "2025-05-01T20:52:31Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.8/flash_attn-2.6.3%2Bcu126torch2.7-cp310-cp310-linux_x86_64.whl"
@@ -109718,7 +109718,7 @@
           "state": "uploaded",
           "size": 190097888,
           "digest": null,
-          "download_count": 3539,
+          "download_count": 3540,
           "created_at": "2025-05-02T01:58:15Z",
           "updated_at": "2025-05-02T01:58:23Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.8/flash_attn-2.7.4.post1%2Bcu126torch2.7-cp310-cp310-linux_x86_64.whl"
@@ -115461,7 +115461,7 @@
           "state": "uploaded",
           "size": 186946063,
           "digest": null,
-          "download_count": 552,
+          "download_count": 553,
           "created_at": "2025-04-26T23:25:44Z",
           "updated_at": "2025-04-26T23:25:49Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.7/flash_attn-2.7.4.post1%2Bcu124torch2.6-cp312-cp312-linux_x86_64.whl"
@@ -119248,7 +119248,7 @@
           "state": "uploaded",
           "size": 186886334,
           "digest": null,
-          "download_count": 33,
+          "download_count": 34,
           "created_at": "2025-02-16T04:55:28Z",
           "updated_at": "2025-02-16T04:55:31Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.6/flash_attn-2.7.4.post1%2Bcu124torch2.2-cp311-cp311-linux_x86_64.whl"
@@ -144214,7 +144214,7 @@
           "state": "uploaded",
           "size": 182448572,
           "digest": null,
-          "download_count": 422,
+          "download_count": 423,
           "created_at": "2024-10-27T20:00:39Z",
           "updated_at": "2024-10-27T20:00:45Z",
           "browser_download_url": "https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.0/flash_attn-2.6.3%2Bcu124torch2.5-cp311-cp311-linux_x86_64.whl"
