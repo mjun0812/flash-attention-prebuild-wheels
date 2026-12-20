@@ -28,6 +28,7 @@ TORCH_FULL_VERSIONS = [
     "2.13.0",
     "2.14.0",
     "2.15.0",
+    "2.16.0",
 ]
 TORCH_SUPPORT_CUDA_VERSIONS = {
     "2.0": ("11.7", "11.8"),
@@ -46,6 +47,7 @@ TORCH_SUPPORT_CUDA_VERSIONS = {
     "2.13": ("12.6", "13.0", "13.2"),
     "2.14": ("12.6", "13.0", "13.2"),
     "2.15": ("13.2", "13.4"),
+    "2.16": ("13.2", "13.4", "13.5"),
 }
 # torch_version: minimum and maximum supported Python versions
 TORCH_SUPPORT_PYTHON_VERSIONS = {
@@ -65,6 +67,7 @@ TORCH_SUPPORT_PYTHON_VERSIONS = {
     "2.13": ("3.10", "3.14"),
     "2.14": ("3.10", "3.14"),
     "2.15": ("3.11", "3.15"),
+    "2.16": ("3.11", "3.15"),
 }
 # torch_version: ROCm versions whose PyTorch index (download.pytorch.org/whl/rocmX.Y)
 # ships that torch release, oldest first. ROCm keeps the dot (7.2, 7.14)
@@ -76,6 +79,7 @@ TORCH_SUPPORT_ROCM_VERSIONS = {
     "2.13": ("7.1", "7.2"),
     "2.14": ("7.2", "7.14"),
     "2.15": ("7.14", "10.0"),
+    "2.16": ("10.1", "10.2"),
 }
 TORCH_EXPERIMENTAL_FREE_THREADED_PYTHON_VERSIONS = {
     "2.6": ("3.13t",),
@@ -88,6 +92,7 @@ TORCH_EXPERIMENTAL_FREE_THREADED_PYTHON_VERSIONS = {
     "2.13": ("3.14t",),
     "2.14": ("3.14t",),
     "2.15": ("3.14t", "3.15t"),
+    "2.16": ("3.14t", "3.15t"),
 }
 
 # FA3 is distributed as a single ABI3 wheel per (torch, cuda) combination, so
@@ -249,8 +254,9 @@ LINUX_MATRIX = {
         "2.13.0",
         "2.14.0",
         "2.15.0",
+        "2.16.0",
     ],
-    "cuda-version": ["12.4", "12.6", "12.8", "12.9", "13.0", "13.2", "13.4"],
+    "cuda-version": ["12.4", "12.6", "12.8", "12.9", "13.0", "13.2", "13.4", "13.5"],
 }
 
 LINUX_ARM64_MATRIX = {
@@ -264,14 +270,15 @@ LINUX_ARM64_MATRIX = {
         "2.13.0",
         "2.14.0",
         "2.15.0",
+        "2.16.0",
     ],
-    "cuda-version": ["12.6", "12.8", "12.9", "13.0", "13.2", "13.4"],
+    "cuda-version": ["12.6", "12.8", "12.9", "13.0", "13.2", "13.4", "13.5"],
 }
 
 # Windows excludes "3.14t" / "3.15t" because torch 2.12.x's setuptools/cpp_extension
 # cannot resolve the free-threaded import library on Windows
 # (LNK1104: python314.lib vs python314t.lib). 3.13t is pruned for torch
-# 2.12.1/2.13.0/2.14.0/2.15.0 by TORCH_EXPERIMENTAL_FREE_THREADED_PYTHON_VERSIONS because
+# 2.12.1 and later by TORCH_EXPERIMENTAL_FREE_THREADED_PYTHON_VERSIONS because
 # those versions do not publish cp313t wheels.
 WINDOWS_PYTHON_VERSIONS = [*PYTHON_VERSIONS, "3.13t"]
 
@@ -286,8 +293,9 @@ WINDOWS_MATRIX = {
         "2.13.0",
         "2.14.0",
         "2.15.0",
+        "2.16.0",
     ],
-    "cuda-version": ["12.6", "12.8", "13.0", "13.2", "13.4"],
+    "cuda-version": ["12.6", "12.8", "13.0", "13.2", "13.4", "13.5"],
 }
 
 # ROCm wheels: FA2 only (FA3 has no Composable Kernel path), Linux x86_64 only
@@ -296,12 +304,19 @@ WINDOWS_MATRIX = {
 # Uses "rocm-version" in place of "cuda-version" as the accelerator axis.
 # Every torch release PyTorch publishes a ROCm build for, from 2.10 on. The
 # rocm-version axis lists all of them; EXCLUDE_ROCM drops the pairs that have
-# no wheel on download.pytorch.org. ROCm ships no free-threaded torch, so the
-# python axis is PYTHON_VERSIONS rather than ALL_PYTHON_VERSIONS.
+# no wheel on download.pytorch.org.
 LINUX_ROCM_MATRIX = {
     "flash-attn-version": [FA2_ROCM_COMMIT],
     "python-version": PYTHON_VERSIONS,
-    "torch-version": ["2.10.0", "2.11.0", "2.12.1", "2.13.0", "2.14.0", "2.15.0"],
+    "torch-version": [
+        "2.10.0",
+        "2.11.0",
+        "2.12.1",
+        "2.13.0",
+        "2.14.0",
+        "2.15.0",
+        "2.16.0",
+    ],
     "rocm-version": ROCM_VERSIONS,
 }
 
