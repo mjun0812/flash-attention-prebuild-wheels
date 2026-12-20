@@ -41,6 +41,7 @@ LINUX_MATRIX = {
         # "2.13.0",
         # "2.14.0",
         # "2.15.0",
+        # "2.16.0",
     ],
     "cuda-version": [
         # "12.4",
@@ -50,6 +51,7 @@ LINUX_MATRIX = {
         # "13.0",
         # "13.2",
         # "13.4",
+        # "13.5",
     ],
 }
 
@@ -72,13 +74,15 @@ LINUX_ARM64_MATRIX = {
         # "2.12.1",
         # "2.13.0",
         # "2.14.0",
-        "2.15.0",
+        # "2.15.0",
+        "2.16.0",
     ],
     "cuda-version": [
         "12.6",
         "13.0",
         "13.2",
         "13.4",
+        "13.5",
     ],
 }
 
@@ -111,7 +115,8 @@ LINUX_SELF_HOSTED_MATRIX = {
         # "2.12.1",
         # "2.13.0",
         # "2.14.0",
-        "2.15.0",
+        # "2.15.0",
+        "2.16.0",
     ],
     "cuda-version": [
         # "12.4",
@@ -121,6 +126,7 @@ LINUX_SELF_HOSTED_MATRIX = {
         "13.0",
         "13.2",
         "13.4",
+        "13.5",
     ],
 }
 
@@ -152,6 +158,7 @@ LINUX_ARM64_SELF_HOSTED_MATRIX = {
         "2.13.0",
         "2.14.0",
         "2.15.0",
+        "2.16.0",
     ],
     "cuda-version": [
         # "12.4",
@@ -161,6 +168,7 @@ LINUX_ARM64_SELF_HOSTED_MATRIX = {
         # "13.0",
         # "13.2",
         # "13.4",
+        # "13.5",
     ],
 }
 
@@ -194,6 +202,7 @@ LINUX_NO_CONTAINER_MATRIX = {
         "2.13.0",
         "2.14.0",
         "2.15.0",
+        "2.16.0",
     ],
     "cuda-version": [
         # "12.4",
@@ -203,6 +212,7 @@ LINUX_NO_CONTAINER_MATRIX = {
         "13.0",
         "13.2",
         "13.4",
+        "13.5",
     ],
 }
 
@@ -236,6 +246,7 @@ LINUX_ARM64_NO_CONTAINER_MATRIX = {
         "2.13.0",
         "2.14.0",
         "2.15.0",
+        "2.16.0",
     ],
     "cuda-version": [
         # "12.4",
@@ -245,6 +256,7 @@ LINUX_ARM64_NO_CONTAINER_MATRIX = {
         "13.0",
         "13.2",
         "13.4",
+        "13.5",
     ],
 }
 
@@ -276,7 +288,8 @@ LINUX_ROCM_MATRIX = {
         # "2.12.1",  # released in v1.2.0
         # "2.13.0",  # released in v1.1.0
         # "2.14.0",  # released in v1.0.0
-        "2.15.0",
+        # "2.15.0",  # released in v1.7.0
+        "2.16.0",
     ],
     # The oldest ROCm version PyTorch publishes for the torch above; one build
     # covers the newer ones too (ADR 0005), so this axis never holds more than
@@ -285,8 +298,10 @@ LINUX_ROCM_MATRIX = {
         # "7.0",
         # "7.1",
         # "7.2",
-        "7.14",
+        # "7.14",
         # "10.0",
+        "10.1",
+        # "10.2",
     ],
     # Every arch the pinned version allows, bundled into one wheel.
     # 10 archs take ~9h per cell on the 32-thread self-hosted runner.
@@ -296,7 +311,7 @@ LINUX_ROCM_MATRIX = {
 WINDOWS_MATRIX = {
     "flash-attn-version": [
         "2.8.3",
-        # FA3_COMMIT,  # built in v1.6.0
+        FA3_COMMIT,
     ],
     "python-version": [
         "3.10",
@@ -317,7 +332,8 @@ WINDOWS_MATRIX = {
         # "2.12.1",
         # "2.13.0",
         # "2.14.0",
-        "2.15.0",
+        # "2.15.0",
+        "2.16.0",
     ],
     "cuda-version": [
         # "12.4",
@@ -325,8 +341,9 @@ WINDOWS_MATRIX = {
         # "12.8",
         # "12.9",
         # "13.0",
-        # "13.2",  # built in v1.6.0
+        "13.2",
         "13.4",
+        "13.5",
     ],
 }
 
@@ -350,12 +367,14 @@ WINDOWS_CODEBUILD_MATRIX = {
         # "2.13.0",
         # "2.14.0",
         # "2.15.0",
+        # "2.16.0",
     ],
     "cuda-version": [
         "12.8",
         # "13.0",
         # "13.2",
         # "13.4",
+        # "13.5",
     ],
 }
 
@@ -371,8 +390,8 @@ WINDOWS_SELF_HOSTED_MATRIX = {
         "3.13",
         "3.14",
         "3.15",
-        # "3.13t",  # torch 2.12.1/2.13.0/2.14.0/2.15.0 no longer publish cp313t wheels
-        # "3.14t" / "3.15t",  # Excluded: torch 2.12.x-2.15.0's setuptools/cpp_extension cannot
+        # "3.13t",  # torch 2.12.1 and later no longer publish cp313t wheels
+        # "3.14t" / "3.15t",  # Excluded: torch 2.12.x's setuptools/cpp_extension cannot
         # resolve the free-threaded import library on Windows
         # (LNK1104: python314.lib vs python314t.lib). Re-enable once PyTorch
         # / setuptools handle this for free-threaded CPython on Windows.
@@ -389,6 +408,7 @@ WINDOWS_SELF_HOSTED_MATRIX = {
         "2.13.0",
         "2.14.0",
         "2.15.0",
+        "2.16.0",
     ],
     "cuda-version": [
         # "12.4",
@@ -398,6 +418,7 @@ WINDOWS_SELF_HOSTED_MATRIX = {
         "13.0",
         "13.2",
         "13.4",
+        "13.5",
     ],
 }
 
@@ -409,11 +430,11 @@ def main():
                 "linux": False,
                 # "linux": LINUX_MATRIX,
                 #
-                "linux_arm64": False,
-                # "linux_arm64": LINUX_ARM64_MATRIX,
+                # "linux_arm64": False,
+                "linux_arm64": LINUX_ARM64_MATRIX,
                 #
-                "linux_self_hosted": False,
-                # "linux_self_hosted": LINUX_SELF_HOSTED_MATRIX,
+                # "linux_self_hosted": False,
+                "linux_self_hosted": LINUX_SELF_HOSTED_MATRIX,
                 #
                 "linux_arm64_self_hosted": False,
                 # "linux_arm64_self_hosted": LINUX_ARM64_SELF_HOSTED_MATRIX,
@@ -424,11 +445,11 @@ def main():
                 "linux_arm64_no_container": False,
                 # "linux_arm64_no_container": LINUX_ARM64_NO_CONTAINER_MATRIX,
                 #
-                # "linux_rocm": False,
-                "linux_rocm": LINUX_ROCM_MATRIX,
+                "linux_rocm": False,
+                # "linux_rocm": LINUX_ROCM_MATRIX,
                 #
-                "windows": False,
-                # "windows": WINDOWS_MATRIX,
+                # "windows": False,
+                "windows": WINDOWS_MATRIX,
                 #
                 "windows_self_hosted": False,
                 # "windows_self_hosted": WINDOWS_SELF_HOSTED_MATRIX,
