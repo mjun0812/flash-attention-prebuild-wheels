@@ -3,10 +3,10 @@
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/mjun0812/flash-attention-prebuild-wheels/total?style=for-the-badge)
 [![Search Page](https://img.shields.io/badge/Search_Page-Find_Your_Wheel-blue?style=for-the-badge&logo=googlelens)](https://mjunya.com/flash-attention-prebuild-wheels/)
 <!-- COVERAGE_BADGE_START -->
-![Linux x86_64](https://img.shields.io/badge/Linux_x86_64-100.0%25-green?style=for-the-badge)
-![Linux x86_64 (ROCm)](https://img.shields.io/badge/Linux_x86_64_%28ROCm%29-100.0%25-green?style=for-the-badge)
-![Linux ARM64](https://img.shields.io/badge/Linux_ARM64-100.0%25-green?style=for-the-badge)
-![Windows](https://img.shields.io/badge/Windows-100.0%25-green?style=for-the-badge)
+![Linux x86_64](https://img.shields.io/badge/Linux_x86_64-90.0%25-green?style=for-the-badge)
+![Linux x86_64 (ROCm)](https://img.shields.io/badge/Linux_x86_64_%28ROCm%29-85.7%25-yellow?style=for-the-badge)
+![Linux ARM64](https://img.shields.io/badge/Linux_ARM64-89.1%25-yellow?style=for-the-badge)
+![Windows](https://img.shields.io/badge/Windows-87.9%25-yellow?style=for-the-badge)
 <!-- COVERAGE_BADGE_END -->
 
 This repository provides wheels for the pre-built [flash-attention](https://github.com/Dao-AILab/flash-attention).
@@ -57,11 +57,11 @@ pip install ./flash_attn-2.6.3+cu124torch2.5-cp312-cp312-linux_x86_64.whl
 
 | Platform | Existing | Missing | Coverage |
 |----------|----------|---------|----------|
-| Linux x86_64 | 642 | 0 | 100.0% |
-| Linux x86_64 (ROCm) | 30 | 0 | 100.0% |
-| Linux ARM64 | 231 | 0 | 100.0% |
-| Windows | 209 | 0 | 100.0% |
-| **Total** | **1112** | **0** | **100.0%** |
+| Linux x86_64 | 648 | 72 | 90.0% |
+| Linux x86_64 (ROCm) | 30 | 5 | 85.7% |
+| Linux ARM64 | 238 | 29 | 89.1% |
+| Windows | 210 | 29 | 87.9% |
+| **Total** | **1126** | **135** | **89.3%** |
 <!-- COVERAGE_TABLE_END -->
 
 > [!NOTE]
