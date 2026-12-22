@@ -6,7 +6,7 @@
 ![Linux x86_64](https://img.shields.io/badge/Linux_x86_64-93.3%25-green?style=for-the-badge)
 ![Linux x86_64 (ROCm)](https://img.shields.io/badge/Linux_x86_64_%28ROCm%29-85.7%25-yellow?style=for-the-badge)
 ![Linux ARM64](https://img.shields.io/badge/Linux_ARM64-89.5%25-yellow?style=for-the-badge)
-![Windows](https://img.shields.io/badge/Windows-90.8%25-green?style=for-the-badge)
+![Windows](https://img.shields.io/badge/Windows-91.2%25-green?style=for-the-badge)
 <!-- COVERAGE_BADGE_END -->
 
 This repository provides wheels for the pre-built [flash-attention](https://github.com/Dao-AILab/flash-attention).
@@ -60,8 +60,8 @@ pip install ./flash_attn-2.6.3+cu124torch2.5-cp312-cp312-linux_x86_64.whl
 | Linux x86_64 | 672 | 48 | 93.3% |
 | Linux x86_64 (ROCm) | 30 | 5 | 85.7% |
 | Linux ARM64 | 239 | 28 | 89.5% |
-| Windows | 217 | 22 | 90.8% |
-| **Total** | **1158** | **103** | **91.8%** |
+| Windows | 218 | 21 | 91.2% |
+| **Total** | **1159** | **102** | **91.9%** |
 <!-- COVERAGE_TABLE_END -->
 
 > [!NOTE]
