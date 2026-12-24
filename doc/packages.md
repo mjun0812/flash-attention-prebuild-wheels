@@ -196,6 +196,7 @@
 | 3.11 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3+cu132torch2.14-cp311-cp311-linux_x86_64.whl) |
 | 3.11 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp311-cp311-linux_x86_64.whl) |
 | 3.11 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp311-cp311-linux_x86_64.whl) |
+| 3.11 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp311-cp311-linux_x86_64.whl) |
 | 3.11 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp311-cp311-linux_x86_64.whl) |
 | 3.12 | 2.5 | 12.4 | [Download1(v0.5.4)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.8.3+cu124torch2.5-cp312-cp312-linux_x86_64.whl), [Download2(v0.4.11)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.11/flash_attn-2.8.3+cu124torch2.5-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.5 | 12.6 | [Download1(v0.5.4)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.8.3+cu126torch2.5-cp312-cp312-linux_x86_64.whl), [Download2(v0.4.11)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.11/flash_attn-2.8.3+cu126torch2.5-cp312-cp312-linux_x86_64.whl) |
@@ -291,6 +292,7 @@
 | 3.13 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3+cu132torch2.14-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp313-cp313-linux_x86_64.whl) |
+| 3.13 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp313-cp313-linux_x86_64.whl) |
 | 3.14t | 2.9 | 12.6 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.8.3+cu126torch2.9-cp314-cp314t-linux_x86_64.whl) |
@@ -336,13 +338,18 @@
 | 3.14 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp314-cp314-linux_x86_64.whl) |
 | 3.14t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp314-cp314t-linux_x86_64.whl) |
 | 3.14 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp314-cp314-linux_x86_64.whl) |
+| 3.14t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp314-cp314t-linux_x86_64.whl) |
 | 3.14 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp314-cp314-linux_x86_64.whl) |
+| 3.14 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp314-cp314-linux_x86_64.whl) |
 | 3.15 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp315-cp315-linux_x86_64.whl) |
 | 3.15t | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp315-cp315t-linux_x86_64.whl) |
 | 3.15 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp315-cp315-linux_x86_64.whl) |
 | 3.15t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp315-cp315t-linux_x86_64.whl) |
 | 3.15 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp315-cp315-linux_x86_64.whl) |
+| 3.15t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp315-cp315t-linux_x86_64.whl) |
 | 3.15 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp315-cp315-linux_x86_64.whl) |
+| 3.15t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp315-cp315t-linux_x86_64.whl) |
+| 3.15t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp315-cp315t-linux_x86_64.whl) |
 
 </details>
 
@@ -603,7 +610,9 @@
 | 3.11 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.7.4+cu132torch2.14-cp311-cp311-linux_x86_64.whl) |
 | 3.11 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp311-cp311-linux_x86_64.whl) |
 | 3.11 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp311-cp311-linux_x86_64.whl) |
+| 3.11 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp311-cp311-linux_x86_64.whl) |
 | 3.11 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp311-cp311-linux_x86_64.whl) |
+| 3.11 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp311-cp311-linux_x86_64.whl) |
 | 3.12 | 2.5 | 12.4 | [Download1(v0.5.4)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.7.4+cu124torch2.5-cp312-cp312-linux_x86_64.whl), [Download2(v0.3.18)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.3.18/flash_attn-2.7.4+cu124torch2.5-cp312-cp312-linux_x86_64.whl), [Download3(v0.3.14)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.3.14/flash_attn-2.7.4+cu124torch2.5-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.5 | 12.6 | [Download1(v0.5.4)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.5.4/flash_attn-2.7.4+cu126torch2.5-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.5 | 12.8 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.7.4+cu128torch2.5-cp312-cp312-linux_x86_64.whl), [Download2(v0.3.18)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.3.18/flash_attn-2.7.4+cu128torch2.5-cp312-cp312-linux_x86_64.whl) |
@@ -641,6 +650,8 @@
 | 3.12 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.7.4+cu132torch2.14-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp312-cp312-linux_x86_64.whl) |
+| 3.12 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp312-cp312-linux_x86_64.whl) |
+| 3.12 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp312-cp312-linux_x86_64.whl) |
 | 3.13 | 2.5 | 12.4 | [Download1(v0.9.32)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.32/flash_attn-2.7.4+cu124torch2.5-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.5 | 12.8 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.7.4+cu128torch2.5-cp313-cp313-linux_x86_64.whl) |
 | 3.13t | 2.6 | 12.4 | [Download1(v0.9.21)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.21/flash_attn-2.7.4+cu124torch2.6-cp313-cp313t-linux_x86_64.whl) |
@@ -693,6 +704,8 @@
 | 3.13 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.7.4+cu132torch2.14-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp313-cp313-linux_x86_64.whl) |
+| 3.13 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp313-cp313-linux_x86_64.whl) |
+| 3.13 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp313-cp313-linux_x86_64.whl) |
 | 3.14t | 2.9 | 12.6 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.7.4+cu126torch2.9-cp314-cp314t-linux_x86_64.whl) |
 | 3.14 | 2.9 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4+cu126torch2.9-cp314-cp314-linux_x86_64.whl) |
 | 3.14t | 2.9 | 12.8 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.7.4+cu128torch2.9-cp314-cp314t-linux_x86_64.whl) |
@@ -736,13 +749,17 @@
 | 3.14 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp314-cp314-linux_x86_64.whl) |
 | 3.14t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp314-cp314t-linux_x86_64.whl) |
 | 3.14 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp314-cp314-linux_x86_64.whl) |
+| 3.14t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp314-cp314t-linux_x86_64.whl) |
+| 3.14t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp314-cp314t-linux_x86_64.whl) |
 | 3.14t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp314-cp314t-linux_x86_64.whl) |
 | 3.15 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp315-cp315-linux_x86_64.whl) |
 | 3.15t | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp315-cp315t-linux_x86_64.whl) |
 | 3.15 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp315-cp315-linux_x86_64.whl) |
 | 3.15t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp315-cp315t-linux_x86_64.whl) |
 | 3.15 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp315-cp315-linux_x86_64.whl) |
+| 3.15t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp315-cp315t-linux_x86_64.whl) |
 | 3.15t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp315-cp315t-linux_x86_64.whl) |
+| 3.15 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp315-cp315-linux_x86_64.whl) |
 | 3.15t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp315-cp315t-linux_x86_64.whl) |
 
 </details>
@@ -1042,6 +1059,7 @@
 | 3.11 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp311-cp311-linux_x86_64.whl) |
 | 3.11 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp311-cp311-linux_x86_64.whl) |
 | 3.11 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp311-cp311-linux_x86_64.whl) |
+| 3.11 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp311-cp311-linux_x86_64.whl) |
 | 3.12 | 2.2 | 11.8 | [Download1(v0.0.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.2/flash_attn-2.6.3+cu118torch2.2-cp312-cp312-linux_x86_64.whl), [Download2(v0.0.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.1/flash_attn-2.6.3+cu118torch2.2-cp312-cp312-linux_x86_64.whl), [Download3(v0.0.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.0/flash_attn-2.6.3+cu118torch2.2-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.2 | 12.1 | [Download1(v0.0.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.2/flash_attn-2.6.3+cu121torch2.2-cp312-cp312-linux_x86_64.whl), [Download2(v0.0.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.1/flash_attn-2.6.3+cu121torch2.2-cp312-cp312-linux_x86_64.whl), [Download3(v0.0.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.0/flash_attn-2.6.3+cu121torch2.2-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.2 | 12.4 | [Download1(v0.0.6)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.6/flash_attn-2.6.3+cu124torch2.2-cp312-cp312-linux_x86_64.whl), [Download2(v0.0.5)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.5/flash_attn-2.6.3+cu124torch2.2-cp312-cp312-linux_x86_64.whl), [Download3(v0.0.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.2/flash_attn-2.6.3+cu124torch2.2-cp312-cp312-linux_x86_64.whl), [Download4(v0.0.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.1/flash_attn-2.6.3+cu124torch2.2-cp312-cp312-linux_x86_64.whl), [Download5(v0.0.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.0.0/flash_attn-2.6.3+cu124torch2.2-cp312-cp312-linux_x86_64.whl) |
@@ -1096,7 +1114,9 @@
 | 3.12 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.6.3+cu132torch2.14-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu132torch2.15-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp312-cp312-linux_x86_64.whl) |
+| 3.12 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp312-cp312-linux_x86_64.whl) |
 | 3.12 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp312-cp312-linux_x86_64.whl) |
+| 3.12 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp312-cp312-linux_x86_64.whl) |
 | 3.13 | 2.5 | 12.4 | [Download1(v0.9.32)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.32/flash_attn-2.6.3+cu124torch2.5-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.5 | 12.8 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.6.3+cu128torch2.5-cp313-cp313-linux_x86_64.whl) |
 | 3.13t | 2.6 | 12.4 | [Download1(v0.9.21)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.21/flash_attn-2.6.3+cu124torch2.6-cp313-cp313t-linux_x86_64.whl) |
@@ -1151,6 +1171,7 @@
 | 3.13 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp313-cp313-linux_x86_64.whl) |
 | 3.13 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp313-cp313-linux_x86_64.whl) |
+| 3.13 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp313-cp313-linux_x86_64.whl) |
 | 3.14t | 2.9 | 12.6 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.6.3+cu126torch2.9-cp314-cp314t-linux_x86_64.whl) |
 | 3.14 | 2.9 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3+cu126torch2.9-cp314-cp314-linux_x86_64.whl) |
 | 3.14t | 2.9 | 12.8 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.6.3+cu128torch2.9-cp314-cp314t-linux_x86_64.whl) |
@@ -1194,13 +1215,19 @@
 | 3.14 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp314-cp314-linux_x86_64.whl) |
 | 3.14t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp314-cp314t-linux_x86_64.whl) |
 | 3.14 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp314-cp314-linux_x86_64.whl) |
+| 3.14t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp314-cp314t-linux_x86_64.whl) |
 | 3.14 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp314-cp314-linux_x86_64.whl) |
+| 3.14 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp314-cp314-linux_x86_64.whl) |
 | 3.15 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu132torch2.15-cp315-cp315-linux_x86_64.whl) |
 | 3.15t | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu132torch2.15-cp315-cp315t-linux_x86_64.whl) |
 | 3.15 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp315-cp315-linux_x86_64.whl) |
 | 3.15t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp315-cp315t-linux_x86_64.whl) |
+| 3.15 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp315-cp315-linux_x86_64.whl) |
 | 3.15t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp315-cp315t-linux_x86_64.whl) |
+| 3.15 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp315-cp315-linux_x86_64.whl) |
 | 3.15t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp315-cp315t-linux_x86_64.whl) |
+| 3.15 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp315-cp315-linux_x86_64.whl) |
+| 3.15t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp315-cp315t-linux_x86_64.whl) |
 
 </details>
 
@@ -1576,6 +1603,8 @@
 | 3.9+ (abi3) | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn_3-3.0.0+cu132torch2.15gite2743ab-cp39-abi3-linux_aarch64.whl) |
 | 3.9+ (abi3) | 2.15 | 13.4 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn_3-3.0.0+cu134torch2.15gite2743ab-cp39-abi3-linux_aarch64.whl) |
 | 3.9+ (abi3) | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn_3-3.0.0+cu132torch2.16gite2743ab-cp39-abi3-linux_aarch64.whl) |
+| 3.9+ (abi3) | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn_3-3.0.0+cu134torch2.16gite2743ab-cp39-abi3-linux_aarch64.whl) |
+| 3.9+ (abi3) | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn_3-3.0.0+cu135torch2.16gite2743ab-cp39-abi3-linux_aarch64.whl) |
 
 </details>
 
@@ -1634,6 +1663,9 @@
 | 3.11 | 2.14 | 13.2 | [Download1(v0.10.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.1/flash_attn-2.8.3+cu132torch2.14-cp311-cp311-linux_aarch64.whl) |
 | 3.11 | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu132torch2.15-cp311-cp311-linux_aarch64.whl) |
 | 3.11 | 2.15 | 13.4 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu134torch2.15-cp311-cp311-linux_aarch64.whl) |
+| 3.11 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp311-cp311-linux_aarch64.whl) |
+| 3.11 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp311-cp311-linux_aarch64.whl) |
+| 3.11 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp311-cp311-linux_aarch64.whl) |
 | 3.12 | 2.5 | 12.4 | [Download1(v0.6.4)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.6.4/flash_attn-2.8.3+cu124torch2.5-cp312-cp312-linux_aarch64.whl) |
 | 3.12 | 2.5 | 12.8 | [Download1(v0.6.4)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.6.4/flash_attn-2.8.3+cu128torch2.5-cp312-cp312-linux_aarch64.whl) |
 | 3.12 | 2.6 | 12.8 | [Download1(v0.6.4)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.6.4/flash_attn-2.8.3+cu128torch2.6-cp312-cp312-linux_aarch64.whl) |
@@ -1659,6 +1691,9 @@
 | 3.12 | 2.14 | 13.2 | [Download1(v0.10.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.1/flash_attn-2.8.3+cu132torch2.14-cp312-cp312-linux_aarch64.whl) |
 | 3.12 | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu132torch2.15-cp312-cp312-linux_aarch64.whl) |
 | 3.12 | 2.15 | 13.4 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu134torch2.15-cp312-cp312-linux_aarch64.whl) |
+| 3.12 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp312-cp312-linux_aarch64.whl) |
+| 3.12 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp312-cp312-linux_aarch64.whl) |
+| 3.12 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp312-cp312-linux_aarch64.whl) |
 | 3.13t | 2.9 | 12.6 | [Download1(v0.9.34)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.34/flash_attn-2.8.3+cu126torch2.9-cp313-cp313t-linux_aarch64.whl) |
 | 3.13 | 2.9 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3+cu126torch2.9-cp313-cp313-linux_aarch64.whl) |
 | 3.13t | 2.9 | 12.8 | [Download1(v0.9.34)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.34/flash_attn-2.8.3+cu128torch2.9-cp313-cp313t-linux_aarch64.whl) |
@@ -1691,6 +1726,9 @@
 | 3.13 | 2.14 | 13.2 | [Download1(v0.10.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.1/flash_attn-2.8.3+cu132torch2.14-cp313-cp313-linux_aarch64.whl) |
 | 3.13 | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu132torch2.15-cp313-cp313-linux_aarch64.whl) |
 | 3.13 | 2.15 | 13.4 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu134torch2.15-cp313-cp313-linux_aarch64.whl) |
+| 3.13 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp313-cp313-linux_aarch64.whl) |
+| 3.13 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp313-cp313-linux_aarch64.whl) |
+| 3.13 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp313-cp313-linux_aarch64.whl) |
 | 3.14t | 2.9 | 12.6 | [Download1(v0.9.34)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.34/flash_attn-2.8.3+cu126torch2.9-cp314-cp314t-linux_aarch64.whl) |
 | 3.14 | 2.9 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3+cu126torch2.9-cp314-cp314-linux_aarch64.whl) |
 | 3.14t | 2.9 | 12.8 | [Download1(v0.9.34)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.34/flash_attn-2.8.3+cu128torch2.9-cp314-cp314t-linux_aarch64.whl) |
@@ -1731,13 +1769,22 @@
 | 3.14t | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu132torch2.15-cp314-cp314t-linux_aarch64.whl) |
 | 3.14 | 2.15 | 13.4 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu134torch2.15-cp314-cp314-linux_aarch64.whl) |
 | 3.14t | 2.15 | 13.4 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu134torch2.15-cp314-cp314t-linux_aarch64.whl) |
+| 3.14 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp314-cp314-linux_aarch64.whl) |
+| 3.14t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp314-cp314t-linux_aarch64.whl) |
 | 3.14 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp314-cp314-linux_aarch64.whl) |
+| 3.14t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp314-cp314t-linux_aarch64.whl) |
+| 3.14 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp314-cp314-linux_aarch64.whl) |
 | 3.14t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp314-cp314t-linux_aarch64.whl) |
 | 3.15 | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu132torch2.15-cp315-cp315-linux_aarch64.whl) |
 | 3.15t | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu132torch2.15-cp315-cp315t-linux_aarch64.whl) |
 | 3.15 | 2.15 | 13.4 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu134torch2.15-cp315-cp315-linux_aarch64.whl) |
 | 3.15t | 2.15 | 13.4 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu134torch2.15-cp315-cp315t-linux_aarch64.whl) |
+| 3.15 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp315-cp315-linux_aarch64.whl) |
 | 3.15t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp315-cp315t-linux_aarch64.whl) |
+| 3.15 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp315-cp315-linux_aarch64.whl) |
+| 3.15t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp315-cp315t-linux_aarch64.whl) |
+| 3.15 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp315-cp315-linux_aarch64.whl) |
+| 3.15t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp315-cp315t-linux_aarch64.whl) |
 
 </details>
 
@@ -1948,6 +1995,7 @@
 | 3.11 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3+cu132torch2.14-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.11 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.11 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.11 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.11 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.6 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3+cu126torch2.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.6 | 12.8 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.8.3+cu128torch2.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
@@ -2028,6 +2076,7 @@
 | 3.13 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3+cu132torch2.14-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.13 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14t | 2.9 | 12.6 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.8.3+cu126torch2.9-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
@@ -2073,13 +2122,18 @@
 | 3.14 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.14t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.14 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu134torch2.15-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.15t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.15t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.15t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 
 </details>
 
@@ -2148,7 +2202,9 @@
 | 3.11 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.7.4+cu132torch2.14-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.11 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.11 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.11 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.11 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.11 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.6 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4+cu126torch2.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.6 | 12.8 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.7.4+cu128torch2.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.6 | 12.9 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.7.4+cu129torch2.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
@@ -2179,6 +2235,8 @@
 | 3.12 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.7.4+cu132torch2.14-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.12 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.12 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13t | 2.6 | 12.6 | [Download1(v0.9.21)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.21/flash_attn-2.7.4+cu126torch2.6-cp313-cp313t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.6 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4+cu126torch2.6-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.6 | 12.8 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.7.4+cu128torch2.6-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
@@ -2227,6 +2285,8 @@
 | 3.13 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.7.4+cu132torch2.14-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.13 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.13 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14t | 2.9 | 12.6 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.7.4+cu126torch2.9-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14 | 2.9 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4+cu126torch2.9-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14t | 2.9 | 12.8 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.7.4+cu128torch2.9-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
@@ -2270,13 +2330,17 @@
 | 3.14 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.14t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.14t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu132torch2.15-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.7.4+cu134torch2.15-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.15t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu132torch2.16-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu134torch2.16-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.15 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.7.4+cu135torch2.16-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 
 </details>
@@ -2348,6 +2412,7 @@
 | 3.11 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.11 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.11 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.11 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.6 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3+cu126torch2.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.6 | 12.8 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.6.3+cu128torch2.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.6 | 12.9 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.6.3+cu129torch2.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
@@ -2378,7 +2443,9 @@
 | 3.12 | 2.14 | 13.2 | [Download1(v0.10.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.6.3+cu132torch2.14-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu132torch2.15-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.12 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.12 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.12 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13t | 2.6 | 12.6 | [Download1(v0.9.21)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.21/flash_attn-2.6.3+cu126torch2.6-cp313-cp313t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.6 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3+cu126torch2.6-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.6 | 12.8 | [Download1(v0.7.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.2/flash_attn-2.6.3+cu128torch2.6-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
@@ -2429,6 +2496,7 @@
 | 3.13 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.13 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.13 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14t | 2.9 | 12.6 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.6.3+cu126torch2.9-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14 | 2.9 | 12.6 | [Download1(v0.7.16)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.6.3+cu126torch2.9-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14t | 2.9 | 12.8 | [Download1(v0.9.30)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.30/flash_attn-2.6.3+cu128torch2.9-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
@@ -2472,13 +2540,19 @@
 | 3.14 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.14t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.14 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.14 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15 | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu132torch2.15-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.15 | 13.2 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu132torch2.15-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15 | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.15 | 13.4 | [Download1(v1.5.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.6.3+cu134torch2.15-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.15 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu132torch2.16-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.15 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 | 3.15t | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu134torch2.16-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.15 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
+| 3.15t | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.6.3+cu135torch2.16-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl) |
 
 </details>
 
@@ -2778,6 +2852,7 @@
 | 3.9+ (abi3) | 2.14 | 13.2 | [Download1(v0.10.2)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.2/flash_attn_3-3.0.0+cu132torch2.14gite2743ab-cp39-abi3-win_amd64.whl) |
 | 3.9+ (abi3) | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn_3-3.0.0+cu132torch2.15gite2743ab-cp39-abi3-win_amd64.whl) |
 | 3.9+ (abi3) | 2.15 | 13.4 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn_3-3.0.0+cu134torch2.15gite2743ab-cp39-abi3-win_amd64.whl) |
+| 3.9+ (abi3) | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn_3-3.0.0+cu134torch2.16gite2743ab-cp39-abi3-win_amd64.whl) |
 | 3.9+ (abi3) | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn_3-3.0.0+cu135torch2.16gite2743ab-cp39-abi3-win_amd64.whl) |
 
 </details>
@@ -2852,6 +2927,8 @@
 | 3.11 | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu132torch2.15-cp311-cp311-win_amd64.whl) |
 | 3.11 | 2.15 | 13.4 | [Download1(v1.6.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.1/flash_attn-2.8.3+cu134torch2.15-cp311-cp311-win_amd64.whl) |
 | 3.11 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp311-cp311-win_amd64.whl) |
+| 3.11 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp311-cp311-win_amd64.whl) |
+| 3.11 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp311-cp311-win_amd64.whl) |
 | 3.12 | 2.5 | 12.4 | [Download1(v0.4.19)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3+cu124torch2.5-cp312-cp312-win_amd64.whl) |
 | 3.12 | 2.5 | 12.6 | [Download1(v0.4.19)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3+cu126torch2.5-cp312-cp312-win_amd64.whl) |
 | 3.12 | 2.5 | 12.8 | [Download1(v0.7.11)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.11/flash_attn-2.8.3+cu128torch2.5-cp312-cp312-win_amd64.whl) |
@@ -2886,6 +2963,7 @@
 | 3.12 | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu132torch2.15-cp312-cp312-win_amd64.whl) |
 | 3.12 | 2.15 | 13.4 | [Download1(v1.6.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.1/flash_attn-2.8.3+cu134torch2.15-cp312-cp312-win_amd64.whl) |
 | 3.12 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp312-cp312-win_amd64.whl) |
+| 3.12 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp312-cp312-win_amd64.whl) |
 | 3.12 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp312-cp312-win_amd64.whl) |
 | 3.13 | 2.6 | 12.4 | [Download1(v0.4.19)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3+cu124torch2.6-cp313-cp313-win_amd64.whl) |
 | 3.13 | 2.6 | 12.6 | [Download1(v0.4.19)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.4.19/flash_attn-2.8.3+cu126torch2.6-cp313-cp313-win_amd64.whl) |
@@ -2952,9 +3030,12 @@
 | 3.14 | 2.15 | 13.4 | [Download1(v1.6.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.1/flash_attn-2.8.3+cu134torch2.15-cp314-cp314-win_amd64.whl) |
 | 3.14 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp314-cp314-win_amd64.whl) |
 | 3.14 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp314-cp314-win_amd64.whl) |
+| 3.14 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp314-cp314-win_amd64.whl) |
 | 3.15 | 2.15 | 13.2 | [Download1(v1.6.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.0/flash_attn-2.8.3+cu132torch2.15-cp315-cp315-win_amd64.whl) |
 | 3.15 | 2.15 | 13.4 | [Download1(v1.6.1)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.6.1/flash_attn-2.8.3+cu134torch2.15-cp315-cp315-win_amd64.whl) |
+| 3.15 | 2.16 | 13.2 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu132torch2.16-cp315-cp315-win_amd64.whl) |
 | 3.15 | 2.16 | 13.4 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu134torch2.16-cp315-cp315-win_amd64.whl) |
+| 3.15 | 2.16 | 13.5 | [Download1(v1.8.0)](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.8.0/flash_attn-2.8.3+cu135torch2.16-cp315-cp315-win_amd64.whl) |
 
 </details>
 
