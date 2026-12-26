@@ -1,5 +1,16 @@
 ## History
 
+### v1.9.0
+
+[Release](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/tag/v1.9.0)
+
+#### Linux x86_64 (ROCm)
+
+| Flash-Attention | Python | PyTorch | CUDA / ROCm |
+| --- | --- | --- | --- |
+| 2.8.4 | 3.11, 3.12, 3.14 | 2.16 | 10.1 |
+
+
 ### v1.8.0
 
 [Release](https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/tag/v1.8.0)
