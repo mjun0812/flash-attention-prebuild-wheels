@@ -4,7 +4,7 @@
 [![Search Page](https://img.shields.io/badge/Search_Page-Find_Your_Wheel-blue?style=for-the-badge&logo=googlelens)](https://mjunya.com/flash-attention-prebuild-wheels/)
 <!-- COVERAGE_BADGE_START -->
 ![Linux x86_64](https://img.shields.io/badge/Linux_x86_64-100.0%25-green?style=for-the-badge)
-![Linux x86_64 (ROCm)](https://img.shields.io/badge/Linux_x86_64_%28ROCm%29-85.7%25-yellow?style=for-the-badge)
+![Linux x86_64 (ROCm)](https://img.shields.io/badge/Linux_x86_64_%28ROCm%29-88.6%25-yellow?style=for-the-badge)
 ![Linux ARM64](https://img.shields.io/badge/Linux_ARM64-100.0%25-green?style=for-the-badge)
 ![Windows](https://img.shields.io/badge/Windows-100.0%25-green?style=for-the-badge)
 <!-- COVERAGE_BADGE_END -->
@@ -58,10 +58,10 @@ pip install ./flash_attn-2.6.3+cu124torch2.5-cp312-cp312-linux_x86_64.whl
 | Platform | Existing | Missing | Coverage |
 |----------|----------|---------|----------|
 | Linux x86_64 | 720 | 0 | 100.0% |
-| Linux x86_64 (ROCm) | 30 | 5 | 85.7% |
+| Linux x86_64 (ROCm) | 31 | 4 | 88.6% |
 | Linux ARM64 | 267 | 0 | 100.0% |
 | Windows | 239 | 0 | 100.0% |
-| **Total** | **1256** | **5** | **99.6%** |
+| **Total** | **1257** | **4** | **99.7%** |
 <!-- COVERAGE_TABLE_END -->
 
 > [!NOTE]
